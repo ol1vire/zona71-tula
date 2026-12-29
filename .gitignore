@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Секреты
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Недокачанные файлы синхронизации
+*.part
+
+# Логи
+*.log
+
+# Редакторы и инструменты
+.idea/
+.vscode/
+.zed/
+.claude/settings.local.json
+
+# Система
+.DS_Store
+Thumbs.db
+desktop.ini
