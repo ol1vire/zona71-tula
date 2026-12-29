@@ -1,7 +1,7 @@
 {
   "source": "https://t.me/Tula_Zona71",
-  "updatedAt": "2026-12-29T13:39:23.032116+00:00",
-  "totalInStock": 38,
+  "updatedAt": "2026-12-29T14:14:02.663267+00:00",
+  "totalInStock": 37,
   "promoBanner": "Запускаем акцию в честь Нового Года🎄🎁 — При покупке телефона дарим защитное стекло, чехол, блок и шнур ❤️",
   "categories": [
     {
@@ -30,34 +30,10 @@
     },
     {
       "name": "Другие гаджеты",
-      "count": 2
+      "count": 1
     }
   ],
   "items": [
-    {
-      "id": 5145,
-      "postUrl": "https://t.me/Tula_Zona71/5145",
-      "date": "2026-12-28",
-      "category": "Другие гаджеты",
-      "title": "«Уходим на праздники! 🎉",
-      "description": "31 декабря работаем до 17:00, а с 1 по 2 января — отдыхаем. Возвращаемся 3 января и дальше работаем с 10:00 до 22:00. Если что-то срочно — пишите в чат или звоните: ответим, как только сможем. Хороших праздников и до встречи! 🎄✨»",
-      "bullets": [],
-      "price": null,
-      "channelPrice": null,
-      "priceNumeric": null,
-      "media": [
-        {
-          "type": "image",
-          "src": "assets/tg/tg_5145_0_1da3271d.jpg"
-        }
-      ],
-      "photos": [
-        "assets/tg/tg_5145_0_1da3271d.jpg"
-      ],
-      "image": "assets/tg/tg_5145_0_1da3271d.jpg",
-      "mediaType": "image",
-      "inStock": true
-    },
     {
       "id": 5133,
       "postUrl": "https://t.me/Tula_Zona71/5133",
@@ -79,38 +55,38 @@
       "media": [
         {
           "type": "image",
-          "src": "assets/tg/tg_5133_0_415bed23.jpg"
+          "src": "assets/tg/tg_5133_0.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5133_1_6ce7018c.jpg"
+          "src": "assets/tg/tg_5133_1.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5133_2_82aff792.jpg"
+          "src": "assets/tg/tg_5133_2.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5133_3_4292065e.jpg"
+          "src": "assets/tg/tg_5133_3.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5133_4_a9fd78f2.jpg"
+          "src": "assets/tg/tg_5133_4.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5133_5_7ef754bc.jpg"
+          "src": "assets/tg/tg_5133_5.jpg"
         }
       ],
       "photos": [
-        "assets/tg/tg_5133_0_415bed23.jpg",
-        "assets/tg/tg_5133_1_6ce7018c.jpg",
-        "assets/tg/tg_5133_2_82aff792.jpg",
-        "assets/tg/tg_5133_3_4292065e.jpg",
-        "assets/tg/tg_5133_4_a9fd78f2.jpg",
-        "assets/tg/tg_5133_5_7ef754bc.jpg"
+        "assets/tg/tg_5133_0.jpg",
+        "assets/tg/tg_5133_1.jpg",
+        "assets/tg/tg_5133_2.jpg",
+        "assets/tg/tg_5133_3.jpg",
+        "assets/tg/tg_5133_4.jpg",
+        "assets/tg/tg_5133_5.jpg"
       ],
-      "image": "assets/tg/tg_5133_0_415bed23.jpg",
+      "image": "assets/tg/tg_5133_0.jpg",
       "mediaType": "image",
       "inStock": true
     },
@@ -135,38 +111,38 @@
       "media": [
         {
           "type": "image",
-          "src": "assets/tg/tg_5122_0_7d289de3.jpg"
+          "src": "assets/tg/tg_5122_0.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5122_1_23d619e3.jpg"
+          "src": "assets/tg/tg_5122_1.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5122_2_bedc2d09.jpg"
+          "src": "assets/tg/tg_5122_2.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5122_3_c1da6bad.jpg"
+          "src": "assets/tg/tg_5122_3.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5122_4_2803f40b.jpg"
+          "src": "assets/tg/tg_5122_4.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5122_5_b01ee4cd.jpg"
+          "src": "assets/tg/tg_5122_5.jpg"
         }
       ],
       "photos": [
-        "assets/tg/tg_5122_0_7d289de3.jpg",
-        "assets/tg/tg_5122_1_23d619e3.jpg",
-        "assets/tg/tg_5122_2_bedc2d09.jpg",
-        "assets/tg/tg_5122_3_c1da6bad.jpg",
-        "assets/tg/tg_5122_4_2803f40b.jpg",
-        "assets/tg/tg_5122_5_b01ee4cd.jpg"
+        "assets/tg/tg_5122_0.jpg",
+        "assets/tg/tg_5122_1.jpg",
+        "assets/tg/tg_5122_2.jpg",
+        "assets/tg/tg_5122_3.jpg",
+        "assets/tg/tg_5122_4.jpg",
+        "assets/tg/tg_5122_5.jpg"
       ],
-      "image": "assets/tg/tg_5122_0_7d289de3.jpg",
+      "image": "assets/tg/tg_5122_0.jpg",
       "mediaType": "image",
       "inStock": true
     },
@@ -191,43 +167,43 @@
       "media": [
         {
           "type": "image",
-          "src": "assets/tg/tg_5115_0_e6087bf7.jpg"
+          "src": "assets/tg/tg_5115_0.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5115_1_8e6797c7.jpg"
+          "src": "assets/tg/tg_5115_1.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5115_2_c09bd1b2.jpg"
+          "src": "assets/tg/tg_5115_2.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5115_3_e1bac7cd.jpg"
+          "src": "assets/tg/tg_5115_3.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5115_4_4e587123.jpg"
+          "src": "assets/tg/tg_5115_4.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5115_5_7594824b.jpg"
+          "src": "assets/tg/tg_5115_5.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5115_6_f274b548.jpg"
+          "src": "assets/tg/tg_5115_6.jpg"
         }
       ],
       "photos": [
-        "assets/tg/tg_5115_0_e6087bf7.jpg",
-        "assets/tg/tg_5115_1_8e6797c7.jpg",
-        "assets/tg/tg_5115_2_c09bd1b2.jpg",
-        "assets/tg/tg_5115_3_e1bac7cd.jpg",
-        "assets/tg/tg_5115_4_4e587123.jpg",
-        "assets/tg/tg_5115_5_7594824b.jpg",
-        "assets/tg/tg_5115_6_f274b548.jpg"
+        "assets/tg/tg_5115_0.jpg",
+        "assets/tg/tg_5115_1.jpg",
+        "assets/tg/tg_5115_2.jpg",
+        "assets/tg/tg_5115_3.jpg",
+        "assets/tg/tg_5115_4.jpg",
+        "assets/tg/tg_5115_5.jpg",
+        "assets/tg/tg_5115_6.jpg"
       ],
-      "image": "assets/tg/tg_5115_0_e6087bf7.jpg",
+      "image": "assets/tg/tg_5115_0.jpg",
       "mediaType": "image",
       "inStock": true
     },
@@ -252,38 +228,38 @@
       "media": [
         {
           "type": "image",
-          "src": "assets/tg/tg_5109_0_a93f5a86.jpg"
+          "src": "assets/tg/tg_5109_0.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5109_1_8178bb7c.jpg"
+          "src": "assets/tg/tg_5109_1.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5109_2_a7e4dd40.jpg"
+          "src": "assets/tg/tg_5109_2.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5109_3_4e56cc28.jpg"
+          "src": "assets/tg/tg_5109_3.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5109_4_a7565565.jpg"
+          "src": "assets/tg/tg_5109_4.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5109_5_4dc53ef2.jpg"
+          "src": "assets/tg/tg_5109_5.jpg"
         }
       ],
       "photos": [
-        "assets/tg/tg_5109_0_a93f5a86.jpg",
-        "assets/tg/tg_5109_1_8178bb7c.jpg",
-        "assets/tg/tg_5109_2_a7e4dd40.jpg",
-        "assets/tg/tg_5109_3_4e56cc28.jpg",
-        "assets/tg/tg_5109_4_a7565565.jpg",
-        "assets/tg/tg_5109_5_4dc53ef2.jpg"
+        "assets/tg/tg_5109_0.jpg",
+        "assets/tg/tg_5109_1.jpg",
+        "assets/tg/tg_5109_2.jpg",
+        "assets/tg/tg_5109_3.jpg",
+        "assets/tg/tg_5109_4.jpg",
+        "assets/tg/tg_5109_5.jpg"
       ],
-      "image": "assets/tg/tg_5109_0_a93f5a86.jpg",
+      "image": "assets/tg/tg_5109_0.jpg",
       "mediaType": "image",
       "inStock": true
     },
@@ -308,23 +284,23 @@
       "media": [
         {
           "type": "image",
-          "src": "assets/tg/tg_5099_0_4784947f.jpg"
+          "src": "assets/tg/tg_5099_0.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5099_1_e581cc86.jpg"
+          "src": "assets/tg/tg_5099_1.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5099_2_f2272202.jpg"
+          "src": "assets/tg/tg_5099_2.jpg"
         }
       ],
       "photos": [
-        "assets/tg/tg_5099_0_4784947f.jpg",
-        "assets/tg/tg_5099_1_e581cc86.jpg",
-        "assets/tg/tg_5099_2_f2272202.jpg"
+        "assets/tg/tg_5099_0.jpg",
+        "assets/tg/tg_5099_1.jpg",
+        "assets/tg/tg_5099_2.jpg"
       ],
-      "image": "assets/tg/tg_5099_0_4784947f.jpg",
+      "image": "assets/tg/tg_5099_0.jpg",
       "mediaType": "image",
       "inStock": true
     },
@@ -349,23 +325,23 @@
       "media": [
         {
           "type": "image",
-          "src": "assets/tg/tg_5096_0_835b0e14.jpg"
+          "src": "assets/tg/tg_5096_0.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5096_1_7d8b81e7.jpg"
+          "src": "assets/tg/tg_5096_1.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5096_2_e78c5034.jpg"
+          "src": "assets/tg/tg_5096_2.jpg"
         }
       ],
       "photos": [
-        "assets/tg/tg_5096_0_835b0e14.jpg",
-        "assets/tg/tg_5096_1_7d8b81e7.jpg",
-        "assets/tg/tg_5096_2_e78c5034.jpg"
+        "assets/tg/tg_5096_0.jpg",
+        "assets/tg/tg_5096_1.jpg",
+        "assets/tg/tg_5096_2.jpg"
       ],
-      "image": "assets/tg/tg_5096_0_835b0e14.jpg",
+      "image": "assets/tg/tg_5096_0.jpg",
       "mediaType": "image",
       "inStock": true
     },
@@ -390,28 +366,28 @@
       "media": [
         {
           "type": "image",
-          "src": "assets/tg/tg_5092_0_85c11080.jpg"
+          "src": "assets/tg/tg_5092_0.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5092_1_6e5ecdf4.jpg"
+          "src": "assets/tg/tg_5092_1.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5092_2_83938fe2.jpg"
+          "src": "assets/tg/tg_5092_2.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5092_3_2eb592ef.jpg"
+          "src": "assets/tg/tg_5092_3.jpg"
         }
       ],
       "photos": [
-        "assets/tg/tg_5092_0_85c11080.jpg",
-        "assets/tg/tg_5092_1_6e5ecdf4.jpg",
-        "assets/tg/tg_5092_2_83938fe2.jpg",
-        "assets/tg/tg_5092_3_2eb592ef.jpg"
+        "assets/tg/tg_5092_0.jpg",
+        "assets/tg/tg_5092_1.jpg",
+        "assets/tg/tg_5092_2.jpg",
+        "assets/tg/tg_5092_3.jpg"
       ],
-      "image": "assets/tg/tg_5092_0_85c11080.jpg",
+      "image": "assets/tg/tg_5092_0.jpg",
       "mediaType": "image",
       "inStock": true
     },
@@ -429,11 +405,11 @@
       "media": [
         {
           "type": "video",
-          "src": "assets/tg/tg_5091_0_40b727b2.mp4"
+          "src": "assets/tg/tg_5091_0.mp4"
         }
       ],
       "photos": [],
-      "image": "assets/tg/tg_5091_0_40b727b2.mp4",
+      "image": "assets/tg/tg_5091_0.mp4",
       "mediaType": "video",
       "inStock": true
     },
@@ -451,11 +427,11 @@
       "media": [
         {
           "type": "video",
-          "src": "assets/tg/tg_5090_0_7d51335a.mp4"
+          "src": "assets/tg/tg_5090_0.mp4"
         }
       ],
       "photos": [],
-      "image": "assets/tg/tg_5090_0_7d51335a.mp4",
+      "image": "assets/tg/tg_5090_0.mp4",
       "mediaType": "video",
       "inStock": true
     },
@@ -473,11 +449,11 @@
       "media": [
         {
           "type": "video",
-          "src": "assets/tg/tg_5089_0_a13e7859.mp4"
+          "src": "assets/tg/tg_5089_0.mp4"
         }
       ],
       "photos": [],
-      "image": "assets/tg/tg_5089_0_a13e7859.mp4",
+      "image": "assets/tg/tg_5089_0.mp4",
       "mediaType": "video",
       "inStock": true
     },
@@ -502,11 +478,11 @@
       "media": [
         {
           "type": "video",
-          "src": "assets/tg/tg_5088_0_d0fca309.mp4"
+          "src": "assets/tg/tg_5088_0.mp4"
         }
       ],
       "photos": [],
-      "image": "assets/tg/tg_5088_0_d0fca309.mp4",
+      "image": "assets/tg/tg_5088_0.mp4",
       "mediaType": "video",
       "inStock": true
     },
@@ -531,11 +507,11 @@
       "media": [
         {
           "type": "video",
-          "src": "assets/tg/tg_5087_0_1924f849.mp4"
+          "src": "assets/tg/tg_5087_0.mp4"
         }
       ],
       "photos": [],
-      "image": "assets/tg/tg_5087_0_1924f849.mp4",
+      "image": "assets/tg/tg_5087_0.mp4",
       "mediaType": "video",
       "inStock": true
     },
@@ -555,11 +531,11 @@
       "media": [
         {
           "type": "video",
-          "src": "assets/tg/tg_5086_0_f3ee43fb.mp4"
+          "src": "assets/tg/tg_5086_0.mp4"
         }
       ],
       "photos": [],
-      "image": "assets/tg/tg_5086_0_f3ee43fb.mp4",
+      "image": "assets/tg/tg_5086_0.mp4",
       "mediaType": "video",
       "inStock": true
     },
@@ -583,11 +559,11 @@
       "media": [
         {
           "type": "video",
-          "src": "assets/tg/tg_5085_0_4e61be73.mp4"
+          "src": "assets/tg/tg_5085_0.mp4"
         }
       ],
       "photos": [],
-      "image": "assets/tg/tg_5085_0_4e61be73.mp4",
+      "image": "assets/tg/tg_5085_0.mp4",
       "mediaType": "video",
       "inStock": true
     },
@@ -611,11 +587,11 @@
       "media": [
         {
           "type": "video",
-          "src": "assets/tg/tg_5084_0_e722f391.mp4"
+          "src": "assets/tg/tg_5084_0.mp4"
         }
       ],
       "photos": [],
-      "image": "assets/tg/tg_5084_0_e722f391.mp4",
+      "image": "assets/tg/tg_5084_0.mp4",
       "mediaType": "video",
       "inStock": true
     },
@@ -640,28 +616,28 @@
       "media": [
         {
           "type": "image",
-          "src": "assets/tg/tg_5078_0_18837a52.jpg"
+          "src": "assets/tg/tg_5078_0.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5078_1_d12c4a77.jpg"
+          "src": "assets/tg/tg_5078_1.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5078_2_6be9bdfa.jpg"
+          "src": "assets/tg/tg_5078_2.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5078_3_1d0b922b.jpg"
+          "src": "assets/tg/tg_5078_3.jpg"
         }
       ],
       "photos": [
-        "assets/tg/tg_5078_0_18837a52.jpg",
-        "assets/tg/tg_5078_1_d12c4a77.jpg",
-        "assets/tg/tg_5078_2_6be9bdfa.jpg",
-        "assets/tg/tg_5078_3_1d0b922b.jpg"
+        "assets/tg/tg_5078_0.jpg",
+        "assets/tg/tg_5078_1.jpg",
+        "assets/tg/tg_5078_2.jpg",
+        "assets/tg/tg_5078_3.jpg"
       ],
-      "image": "assets/tg/tg_5078_0_18837a52.jpg",
+      "image": "assets/tg/tg_5078_0.jpg",
       "mediaType": "image",
       "inStock": true
     },
@@ -686,33 +662,33 @@
       "media": [
         {
           "type": "image",
-          "src": "assets/tg/tg_5073_0_3576d73b.jpg"
+          "src": "assets/tg/tg_5073_0.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5073_1_edc9242e.jpg"
+          "src": "assets/tg/tg_5073_1.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5073_2_b6d30001.jpg"
+          "src": "assets/tg/tg_5073_2.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5073_3_fd1f7950.jpg"
+          "src": "assets/tg/tg_5073_3.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5073_4_81385492.jpg"
+          "src": "assets/tg/tg_5073_4.jpg"
         }
       ],
       "photos": [
-        "assets/tg/tg_5073_0_3576d73b.jpg",
-        "assets/tg/tg_5073_1_edc9242e.jpg",
-        "assets/tg/tg_5073_2_b6d30001.jpg",
-        "assets/tg/tg_5073_3_fd1f7950.jpg",
-        "assets/tg/tg_5073_4_81385492.jpg"
+        "assets/tg/tg_5073_0.jpg",
+        "assets/tg/tg_5073_1.jpg",
+        "assets/tg/tg_5073_2.jpg",
+        "assets/tg/tg_5073_3.jpg",
+        "assets/tg/tg_5073_4.jpg"
       ],
-      "image": "assets/tg/tg_5073_0_3576d73b.jpg",
+      "image": "assets/tg/tg_5073_0.jpg",
       "mediaType": "image",
       "inStock": true
     },
@@ -737,38 +713,38 @@
       "media": [
         {
           "type": "image",
-          "src": "assets/tg/tg_5056_0_0959f41e.jpg"
+          "src": "assets/tg/tg_5056_0.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5056_1_4eb06789.jpg"
+          "src": "assets/tg/tg_5056_1.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5056_2_7042e246.jpg"
+          "src": "assets/tg/tg_5056_2.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5056_3_9beb7c49.jpg"
+          "src": "assets/tg/tg_5056_3.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5056_4_012f353f.jpg"
+          "src": "assets/tg/tg_5056_4.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5056_5_144e586c.jpg"
+          "src": "assets/tg/tg_5056_5.jpg"
         }
       ],
       "photos": [
-        "assets/tg/tg_5056_0_0959f41e.jpg",
-        "assets/tg/tg_5056_1_4eb06789.jpg",
-        "assets/tg/tg_5056_2_7042e246.jpg",
-        "assets/tg/tg_5056_3_9beb7c49.jpg",
-        "assets/tg/tg_5056_4_012f353f.jpg",
-        "assets/tg/tg_5056_5_144e586c.jpg"
+        "assets/tg/tg_5056_0.jpg",
+        "assets/tg/tg_5056_1.jpg",
+        "assets/tg/tg_5056_2.jpg",
+        "assets/tg/tg_5056_3.jpg",
+        "assets/tg/tg_5056_4.jpg",
+        "assets/tg/tg_5056_5.jpg"
       ],
-      "image": "assets/tg/tg_5056_0_0959f41e.jpg",
+      "image": "assets/tg/tg_5056_0.jpg",
       "mediaType": "image",
       "inStock": true
     },
@@ -792,38 +768,38 @@
       "media": [
         {
           "type": "image",
-          "src": "assets/tg/tg_5044_0_755ecbe1.jpg"
+          "src": "assets/tg/tg_5044_0.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5044_1_cd6cc72c.jpg"
+          "src": "assets/tg/tg_5044_1.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5044_2_f4259d49.jpg"
+          "src": "assets/tg/tg_5044_2.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5044_3_143d9d81.jpg"
+          "src": "assets/tg/tg_5044_3.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5044_4_71a21bde.jpg"
+          "src": "assets/tg/tg_5044_4.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5044_5_d12e9c23.jpg"
+          "src": "assets/tg/tg_5044_5.jpg"
         }
       ],
       "photos": [
-        "assets/tg/tg_5044_0_755ecbe1.jpg",
-        "assets/tg/tg_5044_1_cd6cc72c.jpg",
-        "assets/tg/tg_5044_2_f4259d49.jpg",
-        "assets/tg/tg_5044_3_143d9d81.jpg",
-        "assets/tg/tg_5044_4_71a21bde.jpg",
-        "assets/tg/tg_5044_5_d12e9c23.jpg"
+        "assets/tg/tg_5044_0.jpg",
+        "assets/tg/tg_5044_1.jpg",
+        "assets/tg/tg_5044_2.jpg",
+        "assets/tg/tg_5044_3.jpg",
+        "assets/tg/tg_5044_4.jpg",
+        "assets/tg/tg_5044_5.jpg"
       ],
-      "image": "assets/tg/tg_5044_0_755ecbe1.jpg",
+      "image": "assets/tg/tg_5044_0.jpg",
       "mediaType": "image",
       "inStock": true
     },
@@ -848,38 +824,38 @@
       "media": [
         {
           "type": "image",
-          "src": "assets/tg/tg_5033_0_3e3e8010.jpg"
+          "src": "assets/tg/tg_5033_0.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5033_1_8e91eb3a.jpg"
+          "src": "assets/tg/tg_5033_1.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5033_2_5958939b.jpg"
+          "src": "assets/tg/tg_5033_2.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5033_3_1cd29b8c.jpg"
+          "src": "assets/tg/tg_5033_3.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5033_4_85f7bfd5.jpg"
+          "src": "assets/tg/tg_5033_4.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_5033_5_90b5d8da.jpg"
+          "src": "assets/tg/tg_5033_5.jpg"
         }
       ],
       "photos": [
-        "assets/tg/tg_5033_0_3e3e8010.jpg",
-        "assets/tg/tg_5033_1_8e91eb3a.jpg",
-        "assets/tg/tg_5033_2_5958939b.jpg",
-        "assets/tg/tg_5033_3_1cd29b8c.jpg",
-        "assets/tg/tg_5033_4_85f7bfd5.jpg",
-        "assets/tg/tg_5033_5_90b5d8da.jpg"
+        "assets/tg/tg_5033_0.jpg",
+        "assets/tg/tg_5033_1.jpg",
+        "assets/tg/tg_5033_2.jpg",
+        "assets/tg/tg_5033_3.jpg",
+        "assets/tg/tg_5033_4.jpg",
+        "assets/tg/tg_5033_5.jpg"
       ],
-      "image": "assets/tg/tg_5033_0_3e3e8010.jpg",
+      "image": "assets/tg/tg_5033_0.jpg",
       "mediaType": "image",
       "inStock": true
     },
@@ -904,38 +880,38 @@
       "media": [
         {
           "type": "image",
-          "src": "assets/tg/tg_4990_0_4be678ad.jpg"
+          "src": "assets/tg/tg_4990_0.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_4990_1_dd69c1e2.jpg"
+          "src": "assets/tg/tg_4990_1.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_4990_2_68f2a3a9.jpg"
+          "src": "assets/tg/tg_4990_2.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_4990_3_836b1dc1.jpg"
+          "src": "assets/tg/tg_4990_3.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_4990_4_4fae448a.jpg"
+          "src": "assets/tg/tg_4990_4.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_4990_5_41284ad4.jpg"
+          "src": "assets/tg/tg_4990_5.jpg"
         }
       ],
       "photos": [
-        "assets/tg/tg_4990_0_4be678ad.jpg",
-        "assets/tg/tg_4990_1_dd69c1e2.jpg",
-        "assets/tg/tg_4990_2_68f2a3a9.jpg",
-        "assets/tg/tg_4990_3_836b1dc1.jpg",
-        "assets/tg/tg_4990_4_4fae448a.jpg",
-        "assets/tg/tg_4990_5_41284ad4.jpg"
+        "assets/tg/tg_4990_0.jpg",
+        "assets/tg/tg_4990_1.jpg",
+        "assets/tg/tg_4990_2.jpg",
+        "assets/tg/tg_4990_3.jpg",
+        "assets/tg/tg_4990_4.jpg",
+        "assets/tg/tg_4990_5.jpg"
       ],
-      "image": "assets/tg/tg_4990_0_4be678ad.jpg",
+      "image": "assets/tg/tg_4990_0.jpg",
       "mediaType": "image",
       "inStock": true
     },
@@ -960,38 +936,38 @@
       "media": [
         {
           "type": "image",
-          "src": "assets/tg/tg_4968_0_cb05a310.jpg"
+          "src": "assets/tg/tg_4968_0.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_4968_1_959a28ef.jpg"
+          "src": "assets/tg/tg_4968_1.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_4968_2_0790aef4.jpg"
+          "src": "assets/tg/tg_4968_2.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_4968_3_47d0f44c.jpg"
+          "src": "assets/tg/tg_4968_3.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_4968_4_84c7c5f9.jpg"
+          "src": "assets/tg/tg_4968_4.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_4968_5_ca12d36b.jpg"
+          "src": "assets/tg/tg_4968_5.jpg"
         }
       ],
       "photos": [
-        "assets/tg/tg_4968_0_cb05a310.jpg",
-        "assets/tg/tg_4968_1_959a28ef.jpg",
-        "assets/tg/tg_4968_2_0790aef4.jpg",
-        "assets/tg/tg_4968_3_47d0f44c.jpg",
-        "assets/tg/tg_4968_4_84c7c5f9.jpg",
-        "assets/tg/tg_4968_5_ca12d36b.jpg"
+        "assets/tg/tg_4968_0.jpg",
+        "assets/tg/tg_4968_1.jpg",
+        "assets/tg/tg_4968_2.jpg",
+        "assets/tg/tg_4968_3.jpg",
+        "assets/tg/tg_4968_4.jpg",
+        "assets/tg/tg_4968_5.jpg"
       ],
-      "image": "assets/tg/tg_4968_0_cb05a310.jpg",
+      "image": "assets/tg/tg_4968_0.jpg",
       "mediaType": "image",
       "inStock": true
     },
@@ -1015,28 +991,28 @@
       "media": [
         {
           "type": "image",
-          "src": "assets/tg/tg_4944_0_c760e776.jpg"
+          "src": "assets/tg/tg_4944_0.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_4944_1_e48c168e.jpg"
+          "src": "assets/tg/tg_4944_1.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_4944_2_92e71096.jpg"
+          "src": "assets/tg/tg_4944_2.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_4944_3_5f5e6b7d.jpg"
+          "src": "assets/tg/tg_4944_3.jpg"
         }
       ],
       "photos": [
-        "assets/tg/tg_4944_0_c760e776.jpg",
-        "assets/tg/tg_4944_1_e48c168e.jpg",
-        "assets/tg/tg_4944_2_92e71096.jpg",
-        "assets/tg/tg_4944_3_5f5e6b7d.jpg"
+        "assets/tg/tg_4944_0.jpg",
+        "assets/tg/tg_4944_1.jpg",
+        "assets/tg/tg_4944_2.jpg",
+        "assets/tg/tg_4944_3.jpg"
       ],
-      "image": "assets/tg/tg_4944_0_c760e776.jpg",
+      "image": "assets/tg/tg_4944_0.jpg",
       "mediaType": "image",
       "inStock": true
     },
@@ -1061,38 +1037,38 @@
       "media": [
         {
           "type": "image",
-          "src": "assets/tg/tg_4922_0_cad9d785.jpg"
+          "src": "assets/tg/tg_4922_0.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_4922_1_962d4c39.jpg"
+          "src": "assets/tg/tg_4922_1.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_4922_2_6e16d0bd.jpg"
+          "src": "assets/tg/tg_4922_2.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_4922_3_f4f57d1e.jpg"
+          "src": "assets/tg/tg_4922_3.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_4922_4_000bc539.jpg"
+          "src": "assets/tg/tg_4922_4.jpg"
         },
         {
           "type": "image",
-          "src": "assets/tg/tg_4922_5_27bfed4b.jpg"
+          "src": "assets/tg/tg_4922_5.jpg"
         }
       ],
       "photos": [
-        "assets/tg/tg_4922_0_cad9d785.jpg",
-        "assets/tg/tg_4922_1_962d4c39.jpg",
-        "assets/tg/tg_4922_2_6e16d0bd.jpg",
-        "assets/tg/tg_4922_3_f4f57d1e.jpg",
-        "assets/tg/tg_4922_4_000bc539.jpg",
-        "assets/tg/tg_4922_5_27bfed4b.jpg"
+        "assets/tg/tg_4922_0.jpg",
+        "assets/tg/tg_4922_1.jpg",
+        "assets/tg/tg_4922_2.jpg",
+        "assets/tg/tg_4922_3.jpg",
+        "assets/tg/tg_4922_4.jpg",
+        "assets/tg/tg_4922_5.jpg"
       ],
-      "image": "assets/tg/tg_4922_0_cad9d785.jpg",
+      "image": "assets/tg/tg_4922_0.jpg",
       "mediaType": "image",
       "inStock": true
     },
@@ -1110,11 +1086,11 @@
       "media": [
         {
           "type": "video",
-          "src": "assets/tg/tg_4892_0_c1068197.mp4"
+          "src": "assets/tg/tg_4892_0.mp4"
         }
       ],
       "photos": [],
-      "image": "assets/tg/tg_4892_0_c1068197.mp4",
+      "image": "assets/tg/tg_4892_0.mp4",
       "mediaType": "video",
       "inStock": true
     },
@@ -1132,11 +1108,11 @@
       "media": [
         {
           "type": "video",
-          "src": "assets/tg/tg_4891_0_b4d8080f.mp4"
+          "src": "assets/tg/tg_4891_0.mp4"
         }
       ],
       "photos": [],
-      "image": "assets/tg/tg_4891_0_b4d8080f.mp4",
+      "image": "assets/tg/tg_4891_0.mp4",
       "mediaType": "video",
       "inStock": true
     },
@@ -1154,11 +1130,11 @@
       "media": [
         {
           "type": "video",
-          "src": "assets/tg/tg_4890_0_e4fe96a5.mp4"
+          "src": "assets/tg/tg_4890_0.mp4"
         }
       ],
       "photos": [],
-      "image": "assets/tg/tg_4890_0_e4fe96a5.mp4",
+      "image": "assets/tg/tg_4890_0.mp4",
       "mediaType": "video",
       "inStock": true
     },
@@ -1176,11 +1152,11 @@
       "media": [
         {
           "type": "video",
-          "src": "assets/tg/tg_4889_0_97890e22.mp4"
+          "src": "assets/tg/tg_4889_0.mp4"
         }
       ],
       "photos": [],
-      "image": "assets/tg/tg_4889_0_97890e22.mp4",
+      "image": "assets/tg/tg_4889_0.mp4",
       "mediaType": "video",
       "inStock": true
     },
@@ -1198,11 +1174,11 @@
       "media": [
         {
           "type": "video",
-          "src": "assets/tg/tg_4888_0_82e6173e.mp4"
+          "src": "assets/tg/tg_4888_0.mp4"
         }
       ],
       "photos": [],
-      "image": "assets/tg/tg_4888_0_82e6173e.mp4",
+      "image": "assets/tg/tg_4888_0.mp4",
       "mediaType": "video",
       "inStock": true
     },
@@ -1220,11 +1196,11 @@
       "media": [
         {
           "type": "video",
-          "src": "assets/tg/tg_4887_0_bb3f4467.mp4"
+          "src": "assets/tg/tg_4887_0.mp4"
         }
       ],
       "photos": [],
-      "image": "assets/tg/tg_4887_0_bb3f4467.mp4",
+      "image": "assets/tg/tg_4887_0.mp4",
       "mediaType": "video",
       "inStock": true
     },
@@ -1247,11 +1223,11 @@
       "media": [
         {
           "type": "video",
-          "src": "assets/tg/tg_4886_0_3ce8b3fd.mp4"
+          "src": "assets/tg/tg_4886_0.mp4"
         }
       ],
       "photos": [],
-      "image": "assets/tg/tg_4886_0_3ce8b3fd.mp4",
+      "image": "assets/tg/tg_4886_0.mp4",
       "mediaType": "video",
       "inStock": true
     },
@@ -1275,11 +1251,11 @@
       "media": [
         {
           "type": "video",
-          "src": "assets/tg/tg_4885_0_1baced71.mp4"
+          "src": "assets/tg/tg_4885_0.mp4"
         }
       ],
       "photos": [],
-      "image": "assets/tg/tg_4885_0_1baced71.mp4",
+      "image": "assets/tg/tg_4885_0.mp4",
       "mediaType": "video",
       "inStock": true
     },
@@ -1304,11 +1280,11 @@
       "media": [
         {
           "type": "video",
-          "src": "assets/tg/tg_4884_0_2f0865ba.mp4"
+          "src": "assets/tg/tg_4884_0.mp4"
         }
       ],
       "photos": [],
-      "image": "assets/tg/tg_4884_0_2f0865ba.mp4",
+      "image": "assets/tg/tg_4884_0.mp4",
       "mediaType": "video",
       "inStock": true
     },
@@ -1333,11 +1309,11 @@
       "media": [
         {
           "type": "video",
-          "src": "assets/tg/tg_4883_0_e6217373.mp4"
+          "src": "assets/tg/tg_4883_0.mp4"
         }
       ],
       "photos": [],
-      "image": "assets/tg/tg_4883_0_e6217373.mp4",
+      "image": "assets/tg/tg_4883_0.mp4",
       "mediaType": "video",
       "inStock": true
     },
@@ -1362,11 +1338,11 @@
       "media": [
         {
           "type": "video",
-          "src": "assets/tg/tg_4882_0_8802060b.mp4"
+          "src": "assets/tg/tg_4882_0.mp4"
         }
       ],
       "photos": [],
-      "image": "assets/tg/tg_4882_0_8802060b.mp4",
+      "image": "assets/tg/tg_4882_0.mp4",
       "mediaType": "video",
       "inStock": true
     },
@@ -1390,11 +1366,11 @@
       "media": [
         {
           "type": "video",
-          "src": "assets/tg/tg_4881_0_ffdbc4b7.mp4"
+          "src": "assets/tg/tg_4881_0.mp4"
         }
       ],
       "photos": [],
-      "image": "assets/tg/tg_4881_0_ffdbc4b7.mp4",
+      "image": "assets/tg/tg_4881_0.mp4",
       "mediaType": "video",
       "inStock": true
     },
@@ -1412,11 +1388,11 @@
       "media": [
         {
           "type": "video",
-          "src": "assets/tg/tg_4880_0_f1050ca0.mp4"
+          "src": "assets/tg/tg_4880_0.mp4"
         }
       ],
       "photos": [],
-      "image": "assets/tg/tg_4880_0_f1050ca0.mp4",
+      "image": "assets/tg/tg_4880_0.mp4",
       "mediaType": "video",
       "inStock": true
     }

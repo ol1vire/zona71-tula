@@ -1,8 +1,8 @@
 from __future__ import annotations
 
-import hashlib
 import html
 import json
+import os
 import re
 import time
 import urllib.request
@@ -34,6 +34,18 @@ SKIP_PATTERNS = [
     r"доброе\s+утро",
     r"спокойной\s+ночи",
     r"запускаем\s+акцию",
+]
+
+# Объявления магазина. Проверяются только у постов без цены.
+ANNOUNCEMENT_PATTERNS = [
+    r"\bпраздник",
+    r"\bс\s+новым\s+годом\b",
+    r"\b(?:график|режим)\s+работы\b",
+    r"\b(?:не\s+)?работаем\b",
+    r"\bотдыхаем\b",
+    r"\bвыходн(?:ой|ые|ых)\b",
+    r"\bрозыгрыш",
+    r"\bконкурс",
 ]
 
 CATEGORY_RULES: list[tuple[str, list[str]]] = [
@@ -69,10 +81,40 @@ CATEGORY_RULES: list[tuple[str, list[str]]] = [
 ]
 
 
+class SyncError(RuntimeError):
+    """Каталог не удалось получить целиком, сохранять его нельзя."""
+
+
 def _http_get(url: str, timeout: int = 20) -> bytes:
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     with urllib.request.urlopen(req, timeout=timeout) as resp:
         return resp.read()
+
+
+def _fetch_channel_page(url: str, attempts: int = 3) -> str:
+    error: Exception | None = None
+    for attempt in range(attempts):
+        if attempt:
+            time.sleep(2 * attempt)
+        try:
+            page = _http_get(url, timeout=20).decode("utf-8", errors="ignore")
+            # Есть на любой странице ленты, даже пустой; нет на заглушках и ошибках.
+            if "tgme_channel_history" in page:
+                return page
+            error = SyncError("в ответе нет ленты канала")
+        except Exception as exc:
+            error = exc
+    raise SyncError(f"Telegram не ответил ({url}): {error}")
+
+
+def _write_atomic(path: Path, data: bytes) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_name(path.name + ".part")
+    try:
+        tmp.write_bytes(data)
+        os.replace(tmp, path)
+    finally:
+        tmp.unlink(missing_ok=True)
 
 
 def _is_sold(text: str) -> bool:
@@ -94,6 +136,17 @@ def _should_skip(text: str, has_media: bool) -> bool:
         if re.search(pat, low, re.I):
             return True
     return False
+
+
+def _is_announcement(title: str, text: str, has_price: bool) -> bool:
+    """Пост без цены считается товаром, только если товар назван в заголовке."""
+    if has_price:
+        return False
+    if any(re.search(pat, text, re.I) for pat in ANNOUNCEMENT_PATTERNS):
+        return True
+    return not any(
+        re.search(pat, title, re.I) for _, patterns in CATEGORY_RULES for pat in patterns
+    )
 
 
 def _detect_category(title: str, full_text: str) -> str:
@@ -184,19 +237,31 @@ def _extract_title_and_bullets(text: str) -> tuple[str, list[str], str]:
 
 
 def _download_media(url: str, post_id: int, idx: int, ext: str = "jpg") -> str:
-    TG_ASSETS_DIR.mkdir(parents=True, exist_ok=True)
-    short_hash = hashlib.md5(url.encode("utf-8")).hexdigest()[:8]
-    filename = f"tg_{post_id}_{idx}_{short_hash}.{ext}"
+    # Ссылки Telegram меняются при каждой загрузке, поэтому в имени только номер поста.
+    filename = f"tg_{post_id}_{idx}.{ext}"
     local_path = TG_ASSETS_DIR / filename
     min_size = 5000 if ext == "mp4" else 1000
     if not local_path.exists() or local_path.stat().st_size < min_size:
         try:
             raw = _http_get(url, timeout=20)
-            if len(raw) >= min_size:
-                local_path.write_bytes(raw)
+            if len(raw) < min_size:
+                return url
+            _write_atomic(local_path, raw)
         except Exception:
             return url
     return f"assets/tg/{filename}"
+
+
+def _remove_unused_media(items: list[dict[str, Any]]) -> None:
+    """Удаляет файлы постов, которых больше нет в каталоге, и старые дубли."""
+    used = {Path(m["src"]).name for it in items for m in it["media"]}
+    for path in TG_ASSETS_DIR.glob("tg_*"):
+        if path.name in used:
+            continue
+        try:
+            path.unlink()
+        except OSError as exc:  # на Windows файл может быть открыт посетителем
+            print(f"[telegram_sync] {path.name}: {exc}")
 
 
 def _extract_media_from_chunk(chunk: str) -> tuple[list[str], list[str]]:
@@ -226,11 +291,7 @@ def sync_telegram_catalog(max_pages: int = 12, max_photos_per_item: int = 8) -> 
 
     for _ in range(max_pages):
         url = f"{CHANNEL_BASE_URL}?before={before}" if before else CHANNEL_BASE_URL
-        try:
-            page_html = _http_get(url, timeout=20).decode("utf-8", errors="ignore")
-        except Exception as exc:
-            print(f"[telegram_sync] {url}: {exc}")
-            break
+        page_html = _fetch_channel_page(url)
 
         chunks = page_html.split("tgme_widget_message_wrap")[1:]
         if not chunks:
@@ -268,6 +329,8 @@ def sync_telegram_catalog(max_pages: int = 12, max_photos_per_item: int = 8) -> 
 
             title, bullets, description = _extract_title_and_bullets(text)
             reg_price, chan_price, price_num = _parse_prices(text)
+            if _is_announcement(title, text, bool(reg_price or chan_price)):
+                continue
             category = _detect_category(title, text)
 
             media_entries: list[dict[str, str]] = []
@@ -307,6 +370,9 @@ def sync_telegram_catalog(max_pages: int = 12, max_photos_per_item: int = 8) -> 
             break
         before = min_id
 
+    if not items:
+        raise SyncError("в канале не найдено ни одного товара")
+
     items.sort(key=lambda x: x["id"], reverse=True)
 
     preferred_order = [
@@ -338,8 +404,8 @@ def sync_telegram_catalog(max_pages: int = 12, max_photos_per_item: int = 8) -> 
         "items": items,
     }
 
-    DATA_DIR.mkdir(parents=True, exist_ok=True)
-    CATALOG_JSON_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    _write_atomic(CATALOG_JSON_PATH, json.dumps(payload, ensure_ascii=False, indent=2).encode("utf-8"))
+    _remove_unused_media(items)
     return payload
 
 
