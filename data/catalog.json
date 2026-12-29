@@ -1,0 +1,1424 @@
+{
+  "source": "https://t.me/Tula_Zona71",
+  "updatedAt": "2026-12-29T13:39:23.032116+00:00",
+  "totalInStock": 38,
+  "promoBanner": "Запускаем акцию в честь Нового Года🎄🎁 — При покупке телефона дарим защитное стекло, чехол, блок и шнур ❤️",
+  "categories": [
+    {
+      "name": "Телефоны",
+      "count": 13
+    },
+    {
+      "name": "Часы",
+      "count": 5
+    },
+    {
+      "name": "Колонки",
+      "count": 3
+    },
+    {
+      "name": "Наушники",
+      "count": 6
+    },
+    {
+      "name": "Очки",
+      "count": 4
+    },
+    {
+      "name": "Зарядки и аксессуары",
+      "count": 5
+    },
+    {
+      "name": "Другие гаджеты",
+      "count": 2
+    }
+  ],
+  "items": [
+    {
+      "id": 5145,
+      "postUrl": "https://t.me/Tula_Zona71/5145",
+      "date": "2026-12-28",
+      "category": "Другие гаджеты",
+      "title": "«Уходим на праздники! 🎉",
+      "description": "31 декабря работаем до 17:00, а с 1 по 2 января — отдыхаем. Возвращаемся 3 января и дальше работаем с 10:00 до 22:00. Если что-то срочно — пишите в чат или звоните: ответим, как только сможем. Хороших праздников и до встречи! 🎄✨»",
+      "bullets": [],
+      "price": null,
+      "channelPrice": null,
+      "priceNumeric": null,
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5145_0_1da3271d.jpg"
+        }
+      ],
+      "photos": [
+        "assets/tg/tg_5145_0_1da3271d.jpg"
+      ],
+      "image": "assets/tg/tg_5145_0_1da3271d.jpg",
+      "mediaType": "image",
+      "inStock": true
+    },
+    {
+      "id": 5133,
+      "postUrl": "https://t.me/Tula_Zona71/5133",
+      "date": "2026-12-28",
+      "category": "Телефоны",
+      "title": "iPhone 14 Pro 128 гб",
+      "description": "Полностью оригинальный · Менялся АКБ и экран на оригинал · АКБ 100%",
+      "bullets": [
+        "✅Полностью оригинальный",
+        "🪛Менялся АКБ и экран на оригинал",
+        "✅АКБ 100%",
+        "✅Face ID, True Tone, камеры и микрофон работают",
+        "✅Любые проверки с вашей стороны",
+        "✅Комплект телефон. В подарок: шнур+блок, чехол и защитное стекло"
+      ],
+      "price": "31 500 ₽",
+      "channelPrice": "29 000 ₽",
+      "priceNumeric": 29000,
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5133_0_415bed23.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5133_1_6ce7018c.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5133_2_82aff792.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5133_3_4292065e.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5133_4_a9fd78f2.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5133_5_7ef754bc.jpg"
+        }
+      ],
+      "photos": [
+        "assets/tg/tg_5133_0_415bed23.jpg",
+        "assets/tg/tg_5133_1_6ce7018c.jpg",
+        "assets/tg/tg_5133_2_82aff792.jpg",
+        "assets/tg/tg_5133_3_4292065e.jpg",
+        "assets/tg/tg_5133_4_a9fd78f2.jpg",
+        "assets/tg/tg_5133_5_7ef754bc.jpg"
+      ],
+      "image": "assets/tg/tg_5133_0_415bed23.jpg",
+      "mediaType": "image",
+      "inStock": true
+    },
+    {
+      "id": 5122,
+      "postUrl": "https://t.me/Tula_Zona71/5122",
+      "date": "2026-12-27",
+      "category": "Телефоны",
+      "title": "iPhone 12 128 гб",
+      "description": "Полностью оригинальный · Менялся АКБ · АКБ 100%",
+      "bullets": [
+        "✅Полностью оригинальный",
+        "🪛Менялся АКБ",
+        "✅АКБ 100%",
+        "✅Face ID, True Tone, камеры и микрофон работают",
+        "✅Любые проверки с вашей стороны",
+        "✅Комплект телефон. В подарок: шнур+блок, чехол и защитное стекло"
+      ],
+      "price": "14 500 ₽",
+      "channelPrice": "12 000 ₽",
+      "priceNumeric": 12000,
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5122_0_7d289de3.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5122_1_23d619e3.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5122_2_bedc2d09.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5122_3_c1da6bad.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5122_4_2803f40b.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5122_5_b01ee4cd.jpg"
+        }
+      ],
+      "photos": [
+        "assets/tg/tg_5122_0_7d289de3.jpg",
+        "assets/tg/tg_5122_1_23d619e3.jpg",
+        "assets/tg/tg_5122_2_bedc2d09.jpg",
+        "assets/tg/tg_5122_3_c1da6bad.jpg",
+        "assets/tg/tg_5122_4_2803f40b.jpg",
+        "assets/tg/tg_5122_5_b01ee4cd.jpg"
+      ],
+      "image": "assets/tg/tg_5122_0_7d289de3.jpg",
+      "mediaType": "image",
+      "inStock": true
+    },
+    {
+      "id": 5115,
+      "postUrl": "https://t.me/Tula_Zona71/5115",
+      "date": "2026-12-27",
+      "category": "Телефоны",
+      "title": "Google Pixel 10 Pro XL 16/256 gb",
+      "description": "Полностью оригинальный, не вскрывался · Не работает кнопка блокировки экрана · АКБ 97%",
+      "bullets": [
+        "✅Полностью оригинальный, не вскрывался",
+        "🪛Не работает кнопка блокировки экрана",
+        "✅АКБ 97%",
+        "✅Touch id, Face ID, камеры и микрофон работают",
+        "✅Любые проверки с вашей стороны",
+        "✅Комплект телефон, коробка и чехол"
+      ],
+      "price": "47 500 ₽",
+      "channelPrice": "45 000 ₽",
+      "priceNumeric": 45000,
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5115_0_e6087bf7.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5115_1_8e6797c7.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5115_2_c09bd1b2.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5115_3_e1bac7cd.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5115_4_4e587123.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5115_5_7594824b.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5115_6_f274b548.jpg"
+        }
+      ],
+      "photos": [
+        "assets/tg/tg_5115_0_e6087bf7.jpg",
+        "assets/tg/tg_5115_1_8e6797c7.jpg",
+        "assets/tg/tg_5115_2_c09bd1b2.jpg",
+        "assets/tg/tg_5115_3_e1bac7cd.jpg",
+        "assets/tg/tg_5115_4_4e587123.jpg",
+        "assets/tg/tg_5115_5_7594824b.jpg",
+        "assets/tg/tg_5115_6_f274b548.jpg"
+      ],
+      "image": "assets/tg/tg_5115_0_e6087bf7.jpg",
+      "mediaType": "image",
+      "inStock": true
+    },
+    {
+      "id": 5109,
+      "postUrl": "https://t.me/Tula_Zona71/5109",
+      "date": "2026-12-26",
+      "category": "Телефоны",
+      "title": "iPhone 13 128 гб",
+      "description": "Полностью оригинальный, не вскрывался · АКБ 67% · Face ID, True Tone, камеры и микрофон работают",
+      "bullets": [
+        "✅Полностью оригинальный, не вскрывался",
+        "✅АКБ 67%",
+        "✅Face ID, True Tone, камеры и микрофон работают",
+        "✅Любые проверки с вашей стороны",
+        "✅Комплект телефон. В подарок: шнур+блок, чехол и защитное стекло",
+        "✅ Trade-in на ваш iPhone (оценивается ниже рыночной цены)"
+      ],
+      "price": "17 500 ₽",
+      "channelPrice": "15 000 ₽",
+      "priceNumeric": 15000,
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5109_0_a93f5a86.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5109_1_8178bb7c.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5109_2_a7e4dd40.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5109_3_4e56cc28.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5109_4_a7565565.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5109_5_4dc53ef2.jpg"
+        }
+      ],
+      "photos": [
+        "assets/tg/tg_5109_0_a93f5a86.jpg",
+        "assets/tg/tg_5109_1_8178bb7c.jpg",
+        "assets/tg/tg_5109_2_a7e4dd40.jpg",
+        "assets/tg/tg_5109_3_4e56cc28.jpg",
+        "assets/tg/tg_5109_4_a7565565.jpg",
+        "assets/tg/tg_5109_5_4dc53ef2.jpg"
+      ],
+      "image": "assets/tg/tg_5109_0_a93f5a86.jpg",
+      "mediaType": "image",
+      "inStock": true
+    },
+    {
+      "id": 5099,
+      "postUrl": "https://t.me/Tula_Zona71/5099",
+      "date": "2026-12-24",
+      "category": "Колонки",
+      "title": "JBL Go 5 оригинал",
+      "description": "Мощность 4,2 Вт · Фирменное звучание JBL Pro Sound · Насыщенный бас",
+      "bullets": [
+        "✅ Мощность 4,2 Вт",
+        "✅ Фирменное звучание JBL Pro Sound",
+        "✅ Насыщенный бас",
+        "✅ До 7 часов автономной работы",
+        "✅ Дополнительно до 2 часов с Playtime Boost",
+        "✅ Bluetooth 5.3"
+      ],
+      "price": "3 990 ₽",
+      "channelPrice": null,
+      "priceNumeric": 3990,
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5099_0_4784947f.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5099_1_e581cc86.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5099_2_f2272202.jpg"
+        }
+      ],
+      "photos": [
+        "assets/tg/tg_5099_0_4784947f.jpg",
+        "assets/tg/tg_5099_1_e581cc86.jpg",
+        "assets/tg/tg_5099_2_f2272202.jpg"
+      ],
+      "image": "assets/tg/tg_5099_0_4784947f.jpg",
+      "mediaType": "image",
+      "inStock": true
+    },
+    {
+      "id": 5096,
+      "postUrl": "https://t.me/Tula_Zona71/5096",
+      "date": "2026-12-24",
+      "category": "Колонки",
+      "title": "Jbl Go 4 оригинал",
+      "description": "Мощность 4,2 Вт · Фирменное звучание JBL Pro Sound · Насыщенный бас",
+      "bullets": [
+        "✅ Мощность 4,2 Вт",
+        "✅ Фирменное звучание JBL Pro Sound",
+        "✅ Насыщенный бас",
+        "✅ До 7 часов автономной работы",
+        "✅ Дополнительно до 2 часов с Playtime Boost",
+        "✅ Bluetooth 5.3"
+      ],
+      "price": "2 990 ₽",
+      "channelPrice": null,
+      "priceNumeric": 2990,
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5096_0_835b0e14.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5096_1_7d8b81e7.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5096_2_e78c5034.jpg"
+        }
+      ],
+      "photos": [
+        "assets/tg/tg_5096_0_835b0e14.jpg",
+        "assets/tg/tg_5096_1_7d8b81e7.jpg",
+        "assets/tg/tg_5096_2_e78c5034.jpg"
+      ],
+      "image": "assets/tg/tg_5096_0_835b0e14.jpg",
+      "mediaType": "image",
+      "inStock": true
+    },
+    {
+      "id": 5092,
+      "postUrl": "https://t.me/Tula_Zona71/5092",
+      "date": "2026-12-24",
+      "category": "Колонки",
+      "title": "Jbl Flip 7 копия 1в1",
+      "description": "Белая Камуфляж Мощный фирменный звук JBL Flip 7 с глубокими басами 4 Автономность До 16 часов при 70% громкости. Заряжается до 100% за 2,5 часа.",
+      "bullets": [
+        "✅ Лучшее качество на рынке! На колонку нанесена гравировка!!",
+        "✅ В наличии по цветам:",
+        "✅ Комплектация:",
+        "Портативная колонка Jbl flip 7",
+        "Зарядный провод Туре-С",
+        "Руководство пользователя"
+      ],
+      "price": "2 990 ₽",
+      "channelPrice": null,
+      "priceNumeric": 2990,
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5092_0_85c11080.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5092_1_6e5ecdf4.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5092_2_83938fe2.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5092_3_2eb592ef.jpg"
+        }
+      ],
+      "photos": [
+        "assets/tg/tg_5092_0_85c11080.jpg",
+        "assets/tg/tg_5092_1_6e5ecdf4.jpg",
+        "assets/tg/tg_5092_2_83938fe2.jpg",
+        "assets/tg/tg_5092_3_2eb592ef.jpg"
+      ],
+      "image": "assets/tg/tg_5092_0_85c11080.jpg",
+      "mediaType": "image",
+      "inStock": true
+    },
+    {
+      "id": 5091,
+      "postUrl": "https://t.me/Tula_Zona71/5091",
+      "date": "2026-12-23",
+      "category": "Часы",
+      "title": "Apple Watch Ultra 3 49mm",
+      "description": "",
+      "bullets": [],
+      "price": "3 490 ₽",
+      "channelPrice": null,
+      "priceNumeric": 3490,
+      "media": [
+        {
+          "type": "video",
+          "src": "assets/tg/tg_5091_0_40b727b2.mp4"
+        }
+      ],
+      "photos": [],
+      "image": "assets/tg/tg_5091_0_40b727b2.mp4",
+      "mediaType": "video",
+      "inStock": true
+    },
+    {
+      "id": 5090,
+      "postUrl": "https://t.me/Tula_Zona71/5090",
+      "date": "2026-12-23",
+      "category": "Зарядки и аксессуары",
+      "title": "Блок питания Apple 35w",
+      "description": "",
+      "bullets": [],
+      "price": "1 490 ₽",
+      "channelPrice": null,
+      "priceNumeric": 1490,
+      "media": [
+        {
+          "type": "video",
+          "src": "assets/tg/tg_5090_0_7d51335a.mp4"
+        }
+      ],
+      "photos": [],
+      "image": "assets/tg/tg_5090_0_7d51335a.mp4",
+      "mediaType": "video",
+      "inStock": true
+    },
+    {
+      "id": 5089,
+      "postUrl": "https://t.me/Tula_Zona71/5089",
+      "date": "2026-12-23",
+      "category": "Часы",
+      "title": "Apple Watch Ultra 3 49mm",
+      "description": "Комплект: часы, зарядка и 7 ремешков",
+      "bullets": [],
+      "price": "1 990 ₽",
+      "channelPrice": null,
+      "priceNumeric": 1990,
+      "media": [
+        {
+          "type": "video",
+          "src": "assets/tg/tg_5089_0_a13e7859.mp4"
+        }
+      ],
+      "photos": [],
+      "image": "assets/tg/tg_5089_0_a13e7859.mp4",
+      "mediaType": "video",
+      "inStock": true
+    },
+    {
+      "id": 5088,
+      "postUrl": "https://t.me/Tula_Zona71/5088",
+      "date": "2026-12-23",
+      "category": "Наушники",
+      "title": "AirPods Max 2 алюминий",
+      "description": "Звук 10/5, Глубокий и насыщенный бас, способен удивить абсолютно любого меломана. · Шикарный микрофон (Собеседник будет вас ОТЛИЧНО слышать) · УЛУЧШЕННЫЙ И ПОЛНОСТЬЮ ДОРАБОТАННЫЙ флагманский чип Airoha 1561m",
+      "bullets": [
+        "Звук 10/5, Глубокий и насыщенный бас, способен удивить абсолютно любого меломана.",
+        "Шикарный микрофон (Собеседник будет вас ОТЛИЧНО слышать)",
+        "УЛУЧШЕННЫЙ И ПОЛНОСТЬЮ ДОРАБОТАННЫЙ флагманский чип Airoha 1561m",
+        "Активный, 6-и осевой гироскоп, создаёт лучший объем с плавным и мгновенным отслеживанием головы в пространстве, либо придаёт статичным объем ЛЮБОМУ ТРЕКУ!",
+        "Фирменное отверстие под амбушюрами!",
+        "Все гравировки , серийники ( Все пробивается на сайте и отображается в настройках ) ✅"
+      ],
+      "price": "8 990 ₽",
+      "channelPrice": null,
+      "priceNumeric": 8990,
+      "media": [
+        {
+          "type": "video",
+          "src": "assets/tg/tg_5088_0_d0fca309.mp4"
+        }
+      ],
+      "photos": [],
+      "image": "assets/tg/tg_5088_0_d0fca309.mp4",
+      "mediaType": "video",
+      "inStock": true
+    },
+    {
+      "id": 5087,
+      "postUrl": "https://t.me/Tula_Zona71/5087",
+      "date": "2026-12-23",
+      "category": "Наушники",
+      "title": "AirPods Max 2 алюминий",
+      "description": "Звук 10/5, Глубокий и насыщенный бас, способен удивить абсолютно любого меломана. · Шикарный микрофон (Собеседник будет вас ОТЛИЧНО слышать) · УЛУЧШЕННЫЙ И ПОЛНОСТЬЮ ДОРАБОТАННЫЙ флагманский чип Airoha 1561m",
+      "bullets": [
+        "Звук 10/5, Глубокий и насыщенный бас, способен удивить абсолютно любого меломана.",
+        "Шикарный микрофон (Собеседник будет вас ОТЛИЧНО слышать)",
+        "УЛУЧШЕННЫЙ И ПОЛНОСТЬЮ ДОРАБОТАННЫЙ флагманский чип Airoha 1561m",
+        "Активный, 6-и осевой гироскоп, создаёт лучший объем с плавным и мгновенным отслеживанием головы в пространстве, либо придаёт статичным объем ЛЮБОМУ ТРЕКУ!",
+        "Фирменное отверстие под амбушюрами!",
+        "Все гравировки , серийники ( Все пробивается на сайте и отображается в настройках ) ✅"
+      ],
+      "price": "8 990 ₽",
+      "channelPrice": null,
+      "priceNumeric": 8990,
+      "media": [
+        {
+          "type": "video",
+          "src": "assets/tg/tg_5087_0_1924f849.mp4"
+        }
+      ],
+      "photos": [],
+      "image": "assets/tg/tg_5087_0_1924f849.mp4",
+      "mediaType": "video",
+      "inStock": true
+    },
+    {
+      "id": 5086,
+      "postUrl": "https://t.me/Tula_Zona71/5086",
+      "date": "2026-12-23",
+      "category": "Очки",
+      "title": "Очки с камерой",
+      "description": "🔍 Что умеют: · Камера 12MP (Full HD, 1920x1080) с углом обзора 110°. · Встроенная память 32 ГБ — до 10 часов записи. · Работают через Wi-Fi: смотрите отснятое на смартфоне в одно касание (свое приложение). · Батарея: 90 минут активной записи, 10 часов в режиме ожидания. · Воспроизведение музыки. 🕶️ Кому нужно: · Путешественнику (не вынимая телефон из кармана, снимать виды). · Блогеру или оператору (POV-контент за минуту). · Студенту или врачу (запись лекций/манипуляций, не привлекая внимания). · Просто занятому человеку (поймать момент, когда руки в краске или тесте). 📦 В комплекте: очки, сменные линзы, чехол, магнитный кабель Type-C, салфетка. Идеальны для скрытой съемки и спонтанного сторителлинга.",
+      "bullets": [
+        "✅ Первая съемка без экранов. Носите как обычные солнцезащитные очки. Нажмите кнопку на дужке — очки начнут запись видео или фото. Никаких поднятых телефонов. Вы просто смотрите — гаджет запоминает."
+      ],
+      "price": "4 490 ₽",
+      "channelPrice": null,
+      "priceNumeric": 4490,
+      "media": [
+        {
+          "type": "video",
+          "src": "assets/tg/tg_5086_0_f3ee43fb.mp4"
+        }
+      ],
+      "photos": [],
+      "image": "assets/tg/tg_5086_0_f3ee43fb.mp4",
+      "mediaType": "video",
+      "inStock": true
+    },
+    {
+      "id": 5085,
+      "postUrl": "https://t.me/Tula_Zona71/5085",
+      "date": "2026-12-23",
+      "category": "Очки",
+      "title": "Очки как Ray Ban 2 с камерой и кейсом фотохром премиум",
+      "description": "Прослушивание музыки и аудио. Встроенные динамики открытого типа обеспечивают воспроизведение звука. Управление треками реализовано через сенсорную панель. Голосовые команды и звонки. Поддержка голосового ассистента и возможность совершать звонки, не доставая смартфон из кармана. Камера: 12 Мп (фото 3024×4032 рх, видео 1440×1920 рх, 30 кадров/с). Память: 32 ГБ (около 500 фото и 50 видео по 60 сек). Автономность: до 4 часов работы от встроенного аккумулятора; зарядный кейс продлевает время использования до 32-36 часов (6-7 полных зарядок). 2 вида линз (антиблик, солнцезащитные), кейс, инструкция на русском языке, салфетки для линз.",
+      "bullets": [
+        "👓 Смарт Очки с камерой аналог Ray-Ban Meta Gen 2",
+        "👓 Смарт-очки служат компактным гаджетом для съемки контента и общения без использования рук:",
+        "👓 Фото и видео от первого лица. Встроенная камера позволяет делать снимки и записывать видео в режиме реального времени. Управление осуществляется кнопкой на заушнике.",
+        "👓 Технические характеристики",
+        "👓 В комплекте:"
+      ],
+      "price": "6 990 ₽",
+      "channelPrice": null,
+      "priceNumeric": 6990,
+      "media": [
+        {
+          "type": "video",
+          "src": "assets/tg/tg_5085_0_4e61be73.mp4"
+        }
+      ],
+      "photos": [],
+      "image": "assets/tg/tg_5085_0_4e61be73.mp4",
+      "mediaType": "video",
+      "inStock": true
+    },
+    {
+      "id": 5084,
+      "postUrl": "https://t.me/Tula_Zona71/5084",
+      "date": "2026-12-23",
+      "category": "Очки",
+      "title": "Очки как Ray Ban 2 с камерой фотохром 1в1 как оригинал",
+      "description": "Прослушивание музыки и аудио. Встроенные динамики открытого типа обеспечивают воспроизведение звука. Управление треками реализовано через сенсорную панель. Голосовые команды и звонки. Поддержка голосового ассистента и возможность совершать звонки, не доставая смартфон из кармана. Камера: 12 Мп (фото 3024×4032 рх, видео 1440×1920 рх, 30 кадров/с). Память: 32 ГБ (около 500 фото и 50 видео по 60 сек). Автономность: до 4 часов работы от встроенного аккумулятора; зарядный кейс продлевает время использования до 32-36 часов (6-7 полных зарядок). 2 вида линз (антиблик, солнцезащитные), кейс, инструкция на русском языке, салфетки для линз.",
+      "bullets": [
+        "👓 Смарт Очки с камерой аналог Ray-Ban Meta Gen 2",
+        "👓 Смарт-очки служат компактным гаджетом для съемки контента и общения без использования рук:",
+        "👓 Фото и видео от первого лица. Встроенная камера позволяет делать снимки и записывать видео в режиме реального времени. Управление осуществляется кнопкой на заушнике.",
+        "👓 Технические характеристики",
+        "👓 В комплекте:"
+      ],
+      "price": "9 990 ₽",
+      "channelPrice": null,
+      "priceNumeric": 9990,
+      "media": [
+        {
+          "type": "video",
+          "src": "assets/tg/tg_5084_0_e722f391.mp4"
+        }
+      ],
+      "photos": [],
+      "image": "assets/tg/tg_5084_0_e722f391.mp4",
+      "mediaType": "video",
+      "inStock": true
+    },
+    {
+      "id": 5078,
+      "postUrl": "https://t.me/Tula_Zona71/5078",
+      "date": "2026-12-23",
+      "category": "Телефоны",
+      "title": "Realme C75 8/256 гб",
+      "description": "Полностью оригинальный, не вскрывался · АКБ держит хорошо · Face ID, Touch ID, камеры и микрофон работают",
+      "bullets": [
+        "✅Полностью оригинальный, не вскрывался",
+        "✅АКБ держит хорошо",
+        "✅Face ID, Touch ID, камеры и микрофон работают",
+        "✅Любые проверки с вашей стороны",
+        "✅Комплект телефон.",
+        "✅ Trade-in на ваш iPhone (оценивается ниже рыночной цены)"
+      ],
+      "price": "9 500 ₽",
+      "channelPrice": "7 000 ₽",
+      "priceNumeric": 7000,
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5078_0_18837a52.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5078_1_d12c4a77.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5078_2_6be9bdfa.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5078_3_1d0b922b.jpg"
+        }
+      ],
+      "photos": [
+        "assets/tg/tg_5078_0_18837a52.jpg",
+        "assets/tg/tg_5078_1_d12c4a77.jpg",
+        "assets/tg/tg_5078_2_6be9bdfa.jpg",
+        "assets/tg/tg_5078_3_1d0b922b.jpg"
+      ],
+      "image": "assets/tg/tg_5078_0_18837a52.jpg",
+      "mediaType": "image",
+      "inStock": true
+    },
+    {
+      "id": 5073,
+      "postUrl": "https://t.me/Tula_Zona71/5073",
+      "date": "2026-12-23",
+      "category": "Телефоны",
+      "title": "Infinix HOT 12 PRO 8/128 гб",
+      "description": "Полностью оригинальный, не вскрывался · АКБ держит хорошо · Face ID, Touch ID, камеры и микрофон работают",
+      "bullets": [
+        "✅Полностью оригинальный, не вскрывался",
+        "✅АКБ держит хорошо",
+        "✅Face ID, Touch ID, камеры и микрофон работают",
+        "✅Любые проверки с вашей стороны",
+        "✅Комплект телефон.",
+        "✅ Trade-in на ваш iPhone (оценивается ниже рыночной цены)"
+      ],
+      "price": "6 500 ₽",
+      "channelPrice": "5 000 ₽",
+      "priceNumeric": 5000,
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5073_0_3576d73b.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5073_1_edc9242e.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5073_2_b6d30001.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5073_3_fd1f7950.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5073_4_81385492.jpg"
+        }
+      ],
+      "photos": [
+        "assets/tg/tg_5073_0_3576d73b.jpg",
+        "assets/tg/tg_5073_1_edc9242e.jpg",
+        "assets/tg/tg_5073_2_b6d30001.jpg",
+        "assets/tg/tg_5073_3_fd1f7950.jpg",
+        "assets/tg/tg_5073_4_81385492.jpg"
+      ],
+      "image": "assets/tg/tg_5073_0_3576d73b.jpg",
+      "mediaType": "image",
+      "inStock": true
+    },
+    {
+      "id": 5056,
+      "postUrl": "https://t.me/Tula_Zona71/5056",
+      "date": "2026-12-22",
+      "category": "Телефоны",
+      "title": "iPhone 15 128 гб",
+      "description": "Полностью оригинальный, не вскрывался · АКБ 86% · Face ID, True Tone, камеры и микрофон работают",
+      "bullets": [
+        "✅Полностью оригинальный, не вскрывался",
+        "✅АКБ 86%",
+        "✅Face ID, True Tone, камеры и микрофон работают",
+        "✅Любые проверки с вашей стороны",
+        "✅Комплект телефон. В подарок: шнур+блок, чехол и защитное стекло",
+        "✅ Trade-in на ваш iPhone (оценивается ниже рыночной цены)"
+      ],
+      "price": "29 500 ₽",
+      "channelPrice": "27 000 ₽",
+      "priceNumeric": 27000,
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5056_0_0959f41e.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5056_1_4eb06789.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5056_2_7042e246.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5056_3_9beb7c49.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5056_4_012f353f.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5056_5_144e586c.jpg"
+        }
+      ],
+      "photos": [
+        "assets/tg/tg_5056_0_0959f41e.jpg",
+        "assets/tg/tg_5056_1_4eb06789.jpg",
+        "assets/tg/tg_5056_2_7042e246.jpg",
+        "assets/tg/tg_5056_3_9beb7c49.jpg",
+        "assets/tg/tg_5056_4_012f353f.jpg",
+        "assets/tg/tg_5056_5_144e586c.jpg"
+      ],
+      "image": "assets/tg/tg_5056_0_0959f41e.jpg",
+      "mediaType": "image",
+      "inStock": true
+    },
+    {
+      "id": 5044,
+      "postUrl": "https://t.me/Tula_Zona71/5044",
+      "date": "2026-12-22",
+      "category": "Телефоны",
+      "title": "iPhone 12 Pro Max 128 гб",
+      "description": "АКБ 78% · Face ID, True Tone, камеры и микрофон работают · Любые проверки с вашей стороны",
+      "bullets": [
+        "✅АКБ 78%",
+        "✅Face ID, True Tone, камеры и микрофон работают",
+        "✅Любые проверки с вашей стороны",
+        "✅Комплект телефон. В подарок: шнур+блок, чехол и защитное стекло",
+        "✅ Trade-in на ваш iPhone (оценивается ниже рыночной цены)"
+      ],
+      "price": "20 500 ₽",
+      "channelPrice": "18 000 ₽",
+      "priceNumeric": 18000,
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5044_0_755ecbe1.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5044_1_cd6cc72c.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5044_2_f4259d49.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5044_3_143d9d81.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5044_4_71a21bde.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5044_5_d12e9c23.jpg"
+        }
+      ],
+      "photos": [
+        "assets/tg/tg_5044_0_755ecbe1.jpg",
+        "assets/tg/tg_5044_1_cd6cc72c.jpg",
+        "assets/tg/tg_5044_2_f4259d49.jpg",
+        "assets/tg/tg_5044_3_143d9d81.jpg",
+        "assets/tg/tg_5044_4_71a21bde.jpg",
+        "assets/tg/tg_5044_5_d12e9c23.jpg"
+      ],
+      "image": "assets/tg/tg_5044_0_755ecbe1.jpg",
+      "mediaType": "image",
+      "inStock": true
+    },
+    {
+      "id": 5033,
+      "postUrl": "https://t.me/Tula_Zona71/5033",
+      "date": "2026-12-17",
+      "category": "Телефоны",
+      "title": "iPhone 14 Pro Max 256 гб",
+      "description": "Полностью оригинальный · Менялся АКБ на оригинал, у задней камеры на 1х есть пятна · АКБ 100%",
+      "bullets": [
+        "✅Полностью оригинальный",
+        "🪛Менялся АКБ на оригинал, у задней камеры на 1х есть пятна",
+        "✅АКБ 100%",
+        "✅Face ID, True Tone, камеры и микрофон работают",
+        "✅Любые проверки с вашей стороны",
+        "✅Комплект телефон, коробка. В подарок: шнур+блок, чехол и защитное стекло"
+      ],
+      "price": "38 500 ₽",
+      "channelPrice": "36 000 ₽",
+      "priceNumeric": 36000,
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5033_0_3e3e8010.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5033_1_8e91eb3a.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5033_2_5958939b.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5033_3_1cd29b8c.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5033_4_85f7bfd5.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5033_5_90b5d8da.jpg"
+        }
+      ],
+      "photos": [
+        "assets/tg/tg_5033_0_3e3e8010.jpg",
+        "assets/tg/tg_5033_1_8e91eb3a.jpg",
+        "assets/tg/tg_5033_2_5958939b.jpg",
+        "assets/tg/tg_5033_3_1cd29b8c.jpg",
+        "assets/tg/tg_5033_4_85f7bfd5.jpg",
+        "assets/tg/tg_5033_5_90b5d8da.jpg"
+      ],
+      "image": "assets/tg/tg_5033_0_3e3e8010.jpg",
+      "mediaType": "image",
+      "inStock": true
+    },
+    {
+      "id": 4990,
+      "postUrl": "https://t.me/Tula_Zona71/4990",
+      "date": "2026-12-14",
+      "category": "Телефоны",
+      "title": "iPhone 15 Pro Max 256 гб",
+      "description": "Полностью оригинальный, не вскрывался · АКБ 83% · Face ID, True Tone, камеры и микрофон работают",
+      "bullets": [
+        "✅Полностью оригинальный, не вскрывался",
+        "✅АКБ 83%",
+        "✅Face ID, True Tone, камеры и микрофон работают",
+        "✅Любые проверки с вашей стороны",
+        "✅Комплект телефон",
+        "✅Так же можно приобрести: блок+шнур 1000 руб. Чехол 500 руб."
+      ],
+      "price": "49 500 ₽",
+      "channelPrice": "47 000 ₽",
+      "priceNumeric": 47000,
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/tg/tg_4990_0_4be678ad.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_4990_1_dd69c1e2.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_4990_2_68f2a3a9.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_4990_3_836b1dc1.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_4990_4_4fae448a.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_4990_5_41284ad4.jpg"
+        }
+      ],
+      "photos": [
+        "assets/tg/tg_4990_0_4be678ad.jpg",
+        "assets/tg/tg_4990_1_dd69c1e2.jpg",
+        "assets/tg/tg_4990_2_68f2a3a9.jpg",
+        "assets/tg/tg_4990_3_836b1dc1.jpg",
+        "assets/tg/tg_4990_4_4fae448a.jpg",
+        "assets/tg/tg_4990_5_41284ad4.jpg"
+      ],
+      "image": "assets/tg/tg_4990_0_4be678ad.jpg",
+      "mediaType": "image",
+      "inStock": true
+    },
+    {
+      "id": 4968,
+      "postUrl": "https://t.me/Tula_Zona71/4968",
+      "date": "2026-12-13",
+      "category": "Телефоны",
+      "title": "iPhone 14 Plus 128 гб",
+      "description": "Полностью в оригинале · Менялся экран на оригинал, на франтальной камере пятна · АКБ 81%",
+      "bullets": [
+        "✅Полностью в оригинале",
+        "🪛Менялся экран на оригинал, на франтальной камере пятна",
+        "✅АКБ 81%",
+        "✅Face ID, True Tone, камеры и микрофон работают",
+        "✅Любые проверки с вашей стороны",
+        "✅Комплект телефон"
+      ],
+      "price": "20 500 ₽",
+      "channelPrice": "18 000 ₽",
+      "priceNumeric": 18000,
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/tg/tg_4968_0_cb05a310.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_4968_1_959a28ef.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_4968_2_0790aef4.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_4968_3_47d0f44c.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_4968_4_84c7c5f9.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_4968_5_ca12d36b.jpg"
+        }
+      ],
+      "photos": [
+        "assets/tg/tg_4968_0_cb05a310.jpg",
+        "assets/tg/tg_4968_1_959a28ef.jpg",
+        "assets/tg/tg_4968_2_0790aef4.jpg",
+        "assets/tg/tg_4968_3_47d0f44c.jpg",
+        "assets/tg/tg_4968_4_84c7c5f9.jpg",
+        "assets/tg/tg_4968_5_ca12d36b.jpg"
+      ],
+      "image": "assets/tg/tg_4968_0_cb05a310.jpg",
+      "mediaType": "image",
+      "inStock": true
+    },
+    {
+      "id": 4944,
+      "postUrl": "https://t.me/Tula_Zona71/4944",
+      "date": "2026-12-09",
+      "category": "Телефоны",
+      "title": "Action 15 Pro 8/256 gb",
+      "description": "АКБ держит хорошо · Face ID, отпечаток пальца, камеры и микрофон работают · Любые проверки с вашей стороны",
+      "bullets": [
+        "✅АКБ держит хорошо",
+        "✅Face ID, отпечаток пальца, камеры и микрофон работают",
+        "✅Любые проверки с вашей стороны",
+        "✅Комплект телефон",
+        "✅Так же можно приобрести: блок+шнур 1000 руб."
+      ],
+      "price": "15 500 ₽",
+      "channelPrice": "13 000 ₽",
+      "priceNumeric": 13000,
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/tg/tg_4944_0_c760e776.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_4944_1_e48c168e.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_4944_2_92e71096.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_4944_3_5f5e6b7d.jpg"
+        }
+      ],
+      "photos": [
+        "assets/tg/tg_4944_0_c760e776.jpg",
+        "assets/tg/tg_4944_1_e48c168e.jpg",
+        "assets/tg/tg_4944_2_92e71096.jpg",
+        "assets/tg/tg_4944_3_5f5e6b7d.jpg"
+      ],
+      "image": "assets/tg/tg_4944_0_c760e776.jpg",
+      "mediaType": "image",
+      "inStock": true
+    },
+    {
+      "id": 4922,
+      "postUrl": "https://t.me/Tula_Zona71/4922",
+      "date": "2026-12-06",
+      "category": "Телефоны",
+      "title": "iPhone 14 Pro Max 128 гб",
+      "description": "Полностью в оригинале, не вскрывался · АКБ 85% · Face ID, True Tone, камеры и микрофон работают",
+      "bullets": [
+        "✅Полностью в оригинале, не вскрывался",
+        "✅АКБ 85%",
+        "✅Face ID, True Tone, камеры и микрофон работают",
+        "✅Любые проверки с вашей стороны",
+        "✅Комплект телефон и коробка",
+        "✅Так же можно приобрести: блок+шнур 1000 руб. Чехол 500 руб."
+      ],
+      "price": "37 500 ₽",
+      "channelPrice": "35 000 ₽",
+      "priceNumeric": 35000,
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/tg/tg_4922_0_cad9d785.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_4922_1_962d4c39.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_4922_2_6e16d0bd.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_4922_3_f4f57d1e.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_4922_4_000bc539.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_4922_5_27bfed4b.jpg"
+        }
+      ],
+      "photos": [
+        "assets/tg/tg_4922_0_cad9d785.jpg",
+        "assets/tg/tg_4922_1_962d4c39.jpg",
+        "assets/tg/tg_4922_2_6e16d0bd.jpg",
+        "assets/tg/tg_4922_3_f4f57d1e.jpg",
+        "assets/tg/tg_4922_4_000bc539.jpg",
+        "assets/tg/tg_4922_5_27bfed4b.jpg"
+      ],
+      "image": "assets/tg/tg_4922_0_cad9d785.jpg",
+      "mediaType": "image",
+      "inStock": true
+    },
+    {
+      "id": 4892,
+      "postUrl": "https://t.me/Tula_Zona71/4892",
+      "date": "2026-12-02",
+      "category": "Зарядки и аксессуары",
+      "title": "Зарядка для Apple Watch",
+      "description": "",
+      "bullets": [],
+      "price": "890 ₽",
+      "channelPrice": null,
+      "priceNumeric": 890,
+      "media": [
+        {
+          "type": "video",
+          "src": "assets/tg/tg_4892_0_c1068197.mp4"
+        }
+      ],
+      "photos": [],
+      "image": "assets/tg/tg_4892_0_c1068197.mp4",
+      "mediaType": "video",
+      "inStock": true
+    },
+    {
+      "id": 4891,
+      "postUrl": "https://t.me/Tula_Zona71/4891",
+      "date": "2026-12-02",
+      "category": "Зарядки и аксессуары",
+      "title": "Блок + шнур type-c Apple 35w",
+      "description": "",
+      "bullets": [],
+      "price": "990 ₽",
+      "channelPrice": null,
+      "priceNumeric": 990,
+      "media": [
+        {
+          "type": "video",
+          "src": "assets/tg/tg_4891_0_b4d8080f.mp4"
+        }
+      ],
+      "photos": [],
+      "image": "assets/tg/tg_4891_0_b4d8080f.mp4",
+      "mediaType": "video",
+      "inStock": true
+    },
+    {
+      "id": 4890,
+      "postUrl": "https://t.me/Tula_Zona71/4890",
+      "date": "2026-12-02",
+      "category": "Зарядки и аксессуары",
+      "title": "Блок питания Apple 40w",
+      "description": "",
+      "bullets": [],
+      "price": "1 990 ₽",
+      "channelPrice": null,
+      "priceNumeric": 1990,
+      "media": [
+        {
+          "type": "video",
+          "src": "assets/tg/tg_4890_0_e4fe96a5.mp4"
+        }
+      ],
+      "photos": [],
+      "image": "assets/tg/tg_4890_0_e4fe96a5.mp4",
+      "mediaType": "video",
+      "inStock": true
+    },
+    {
+      "id": 4889,
+      "postUrl": "https://t.me/Tula_Zona71/4889",
+      "date": "2026-12-02",
+      "category": "Зарядки и аксессуары",
+      "title": "Беспроводная зарядка для IPhone, Apple Watch и AirPods (цвета: белая и черная)",
+      "description": "",
+      "bullets": [],
+      "price": "990 ₽",
+      "channelPrice": null,
+      "priceNumeric": 990,
+      "media": [
+        {
+          "type": "video",
+          "src": "assets/tg/tg_4889_0_97890e22.mp4"
+        }
+      ],
+      "photos": [],
+      "image": "assets/tg/tg_4889_0_97890e22.mp4",
+      "mediaType": "video",
+      "inStock": true
+    },
+    {
+      "id": 4888,
+      "postUrl": "https://t.me/Tula_Zona71/4888",
+      "date": "2026-12-02",
+      "category": "Часы",
+      "title": "Apple Watch 11 46mm",
+      "description": "",
+      "bullets": [],
+      "price": "1 990 ₽",
+      "channelPrice": null,
+      "priceNumeric": 1990,
+      "media": [
+        {
+          "type": "video",
+          "src": "assets/tg/tg_4888_0_82e6173e.mp4"
+        }
+      ],
+      "photos": [],
+      "image": "assets/tg/tg_4888_0_82e6173e.mp4",
+      "mediaType": "video",
+      "inStock": true
+    },
+    {
+      "id": 4887,
+      "postUrl": "https://t.me/Tula_Zona71/4887",
+      "date": "2026-12-01",
+      "category": "Часы",
+      "title": "Apple Watch Ultra 3 49mm",
+      "description": "",
+      "bullets": [],
+      "price": "1 990 ₽",
+      "channelPrice": null,
+      "priceNumeric": 1990,
+      "media": [
+        {
+          "type": "video",
+          "src": "assets/tg/tg_4887_0_bb3f4467.mp4"
+        }
+      ],
+      "photos": [],
+      "image": "assets/tg/tg_4887_0_bb3f4467.mp4",
+      "mediaType": "video",
+      "inStock": true
+    },
+    {
+      "id": 4886,
+      "postUrl": "https://t.me/Tula_Zona71/4886",
+      "date": "2026-12-01",
+      "category": "Наушники",
+      "title": "AirPods Pro 2",
+      "description": "Беспроводные наушники AirPods 2. Внешне полностью повторяют дизайн оригинала — отличить визуально практически невозможно. Наушники обеспечивают чистый и сбалансированный звук, стабильное подключение по Bluetooth и удобное управление жестами. Поддерживается активное шумоподавление, а также режим прозрачности для комфортного общения и использования в городе. Легкие и удобные, хорошо сидят в ушах, подходят для длительного использования. Зарядный кейс компактный, с поддержкой беспроводной зарядки. Основные характеристики: Отличный вариант для тех, кто хочет дизайн и функции AirPods по более доступной цене.",
+      "bullets": [
+        "Режим прозрачности",
+        "Подключение по Bluetooth",
+        "Автономность: до 4–6 часов работы, до 20–30 часов с кейсом",
+        "Удобное сенсорное управление"
+      ],
+      "price": "1 490 ₽",
+      "channelPrice": null,
+      "priceNumeric": 1490,
+      "media": [
+        {
+          "type": "video",
+          "src": "assets/tg/tg_4886_0_3ce8b3fd.mp4"
+        }
+      ],
+      "photos": [],
+      "image": "assets/tg/tg_4886_0_3ce8b3fd.mp4",
+      "mediaType": "video",
+      "inStock": true
+    },
+    {
+      "id": 4885,
+      "postUrl": "https://t.me/Tula_Zona71/4885",
+      "date": "2026-12-01",
+      "category": "Наушники",
+      "title": "AirPods Pro 3",
+      "description": "Беспроводные наушники AirPods 3 ANC (копия высокого качества). Качественная реплика AirPods 3 с активным шумоподавлением (ANC). Внешне полностью повторяют дизайн оригинала — отличить визуально практически невозможно. Наушники обеспечивают чистый и сбалансированный звук, стабильное подключение по Bluetooth и удобное управление жестами. Поддерживается активное шумоподавление, а также режим прозрачности для комфортного общения и использования в городе. Легкие и удобные, хорошо сидят в ушах, подходят для длительного использования. Зарядный кейс компактный, с поддержкой беспроводной зарядки. Основные характеристики: Отличный вариант для тех, кто хочет дизайн и функции AirPods по более доступной цене.",
+      "bullets": [
+        "Активное шумоподавление (ANC)",
+        "Режим прозрачности",
+        "Подключение по Bluetooth",
+        "Автономность: до 4–6 часов работы, до 20–30 часов с кейсом",
+        "Удобное сенсорное управление"
+      ],
+      "price": "1 490 ₽",
+      "channelPrice": null,
+      "priceNumeric": 1490,
+      "media": [
+        {
+          "type": "video",
+          "src": "assets/tg/tg_4885_0_1baced71.mp4"
+        }
+      ],
+      "photos": [],
+      "image": "assets/tg/tg_4885_0_1baced71.mp4",
+      "mediaType": "video",
+      "inStock": true
+    },
+    {
+      "id": 4884,
+      "postUrl": "https://t.me/Tula_Zona71/4884",
+      "date": "2026-12-01",
+      "category": "Часы",
+      "title": "Набор 6 в 1",
+      "description": "Apple Watch Ultra с силиконовым ремешком · AirPods pro 2 · Battery pack с анимацией",
+      "bullets": [
+        "🔹Apple Watch Ultra с силиконовым ремешком",
+        "🔹AirPods pro 2",
+        "🔹Battery pack с анимацией",
+        "🔹Беспроводная зарядка MagSafe",
+        "🔹Бло зарядки",
+        "🔹Провод lighting-type C"
+      ],
+      "price": "2 999 ₽",
+      "channelPrice": null,
+      "priceNumeric": 2999,
+      "media": [
+        {
+          "type": "video",
+          "src": "assets/tg/tg_4884_0_2f0865ba.mp4"
+        }
+      ],
+      "photos": [],
+      "image": "assets/tg/tg_4884_0_2f0865ba.mp4",
+      "mediaType": "video",
+      "inStock": true
+    },
+    {
+      "id": 4883,
+      "postUrl": "https://t.me/Tula_Zona71/4883",
+      "date": "2026-12-01",
+      "category": "Наушники",
+      "title": "AirPods Max 2 пластиковые",
+      "description": "Звук 10/5, Глубокий и насыщенный бас, способен удивить абсолютно любого меломана. · Шикарный микрофон (Собеседник будет вас ОТЛИЧНО слышать) · УЛУЧШЕННЫЙ И ПОЛНОСТЬЮ ДОРАБОТАННЫЙ флагманский чип Airoha 1561m",
+      "bullets": [
+        "Звук 10/5, Глубокий и насыщенный бас, способен удивить абсолютно любого меломана.",
+        "Шикарный микрофон (Собеседник будет вас ОТЛИЧНО слышать)",
+        "УЛУЧШЕННЫЙ И ПОЛНОСТЬЮ ДОРАБОТАННЫЙ флагманский чип Airoha 1561m",
+        "Активный, 6-и осевой гироскоп, создаёт лучший объем с плавным и мгновенным отслеживанием головы в пространстве, либо придаёт статичным объем ЛЮБОМУ ТРЕКУ!",
+        "Фирменное отверстие под амбушюрами!",
+        "Все гравировки , серийники ( Все пробивается на сайте и отображается в настройках ) ✅"
+      ],
+      "price": "5 990 ₽",
+      "channelPrice": null,
+      "priceNumeric": 5990,
+      "media": [
+        {
+          "type": "video",
+          "src": "assets/tg/tg_4883_0_e6217373.mp4"
+        }
+      ],
+      "photos": [],
+      "image": "assets/tg/tg_4883_0_e6217373.mp4",
+      "mediaType": "video",
+      "inStock": true
+    },
+    {
+      "id": 4882,
+      "postUrl": "https://t.me/Tula_Zona71/4882",
+      "date": "2026-12-01",
+      "category": "Наушники",
+      "title": "AirPods Max 2 алюминий",
+      "description": "Звук 10/5, Глубокий и насыщенный бас, способен удивить абсолютно любого меломана. · Шикарный микрофон (Собеседник будет вас ОТЛИЧНО слышать) · УЛУЧШЕННЫЙ И ПОЛНОСТЬЮ ДОРАБОТАННЫЙ флагманский чип Airoha 1561m",
+      "bullets": [
+        "Звук 10/5, Глубокий и насыщенный бас, способен удивить абсолютно любого меломана.",
+        "Шикарный микрофон (Собеседник будет вас ОТЛИЧНО слышать)",
+        "УЛУЧШЕННЫЙ И ПОЛНОСТЬЮ ДОРАБОТАННЫЙ флагманский чип Airoha 1561m",
+        "Активный, 6-и осевой гироскоп, создаёт лучший объем с плавным и мгновенным отслеживанием головы в пространстве, либо придаёт статичным объем ЛЮБОМУ ТРЕКУ!",
+        "Фирменное отверстие под амбушюрами!",
+        "Все гравировки , серийники ( Все пробивается на сайте и отображается в настройках ) ✅"
+      ],
+      "price": "8 990 ₽",
+      "channelPrice": null,
+      "priceNumeric": 8990,
+      "media": [
+        {
+          "type": "video",
+          "src": "assets/tg/tg_4882_0_8802060b.mp4"
+        }
+      ],
+      "photos": [],
+      "image": "assets/tg/tg_4882_0_8802060b.mp4",
+      "mediaType": "video",
+      "inStock": true
+    },
+    {
+      "id": 4881,
+      "postUrl": "https://t.me/Tula_Zona71/4881",
+      "date": "2026-12-01",
+      "category": "Очки",
+      "title": "Очки как Ray Ban 2 с камерой премиум",
+      "description": "Прослушивание музыки и аудио. Встроенные динамики открытого типа обеспечивают воспроизведение звука. Управление треками реализовано через сенсорную панель. Голосовые команды и звонки. Поддержка голосового ассистента и возможность совершать звонки, не доставая смартфон из кармана. Камера: 12 Мп (фото 3024×4032 рх, видео 1440×1920 рх, 30 кадров/с). Память: 32 ГБ (около 500 фото и 50 видео по 60 сек). Автономность: до 4 часов работы от встроенного аккумулятора; зарядный кейс продлевает время использования до 32-36 часов (6-7 полных зарядок). 2 вида линз (антиблик, солнцезащитные), кейс, инструкция на русском языке, салфетки для линз.",
+      "bullets": [
+        "👓 Смарт Очки с камерой аналог Ray-Ban Meta Gen 2",
+        "👓 Смарт-очки служат компактным гаджетом для съемки контента и общения без использования рук:",
+        "👓 Фото и видео от первого лица. Встроенная камера позволяет делать снимки и записывать видео в режиме реального времени. Управление осуществляется кнопкой на заушнике.",
+        "👓 Технические характеристики",
+        "👓 В комплекте:"
+      ],
+      "price": "8 990 ₽",
+      "channelPrice": null,
+      "priceNumeric": 8990,
+      "media": [
+        {
+          "type": "video",
+          "src": "assets/tg/tg_4881_0_ffdbc4b7.mp4"
+        }
+      ],
+      "photos": [],
+      "image": "assets/tg/tg_4881_0_ffdbc4b7.mp4",
+      "mediaType": "video",
+      "inStock": true
+    },
+    {
+      "id": 4880,
+      "postUrl": "https://t.me/Tula_Zona71/4880",
+      "date": "2026-12-01",
+      "category": "Другие гаджеты",
+      "title": "Набор расчесок Dyson 💅",
+      "description": "В наборе: ✨большая массажная расческа ✨гребень с большими зубчиками ✨брашинг с керамическим покрытием ✨2 заколки / 2 крабика",
+      "bullets": [],
+      "price": "3 990 ₽",
+      "channelPrice": null,
+      "priceNumeric": 3990,
+      "media": [
+        {
+          "type": "video",
+          "src": "assets/tg/tg_4880_0_f1050ca0.mp4"
+        }
+      ],
+      "photos": [],
+      "image": "assets/tg/tg_4880_0_f1050ca0.mp4",
+      "mediaType": "video",
+      "inStock": true
+    }
+  ]
+}
