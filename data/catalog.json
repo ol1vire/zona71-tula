@@ -1,16 +1,16 @@
 {
   "source": "https://t.me/Tula_Zona71",
-  "updatedAt": "2026-12-30T07:21:05.861746+00:00",
-  "totalInStock": 36,
+  "updatedAt": "2026-12-30T17:53:47.167288+00:00",
+  "totalInStock": 33,
   "promoBanner": "Запускаем акцию в честь Нового Года🎄🎁 — При покупке телефона дарим защитное стекло, чехол, блок и шнур ❤️",
   "categories": [
     {
       "name": "Телефоны",
-      "count": 11
+      "count": 9
     },
     {
       "name": "Часы",
-      "count": 6
+      "count": 5
     },
     {
       "name": "Колонки",
@@ -34,6 +34,56 @@
     }
   ],
   "items": [
+    {
+      "id": 5148,
+      "postUrl": "https://t.me/Tula_Zona71/5148",
+      "date": "2026-12-30",
+      "category": "Телефоны",
+      "title": "Samsung Galaxy A55 12/256 gb",
+      "description": "АКБ держит хорошо · Face ID, отпечаток пальца, камеры и микрофон работают · Любые проверки с вашей стороны",
+      "bullets": [
+        "✅АКБ держит хорошо",
+        "✅Face ID, отпечаток пальца, камеры и микрофон работают",
+        "✅Любые проверки с вашей стороны",
+        "✅Комплект телефон и коробка",
+        "✅Так же можно приобрести: блок+шнур 1000 руб."
+      ],
+      "price": "18 500 ₽",
+      "channelPrice": "16 000 ₽",
+      "priceNumeric": 16000,
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5148_0.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5148_1.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5148_2.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5148_3.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5148_4.jpg"
+        }
+      ],
+      "photos": [
+        "assets/tg/tg_5148_0.jpg",
+        "assets/tg/tg_5148_1.jpg",
+        "assets/tg/tg_5148_2.jpg",
+        "assets/tg/tg_5148_3.jpg",
+        "assets/tg/tg_5148_4.jpg"
+      ],
+      "image": "assets/tg/tg_5148_0.jpg",
+      "mediaType": "image",
+      "inStock": true
+    },
     {
       "id": 5133,
       "postUrl": "https://t.me/Tula_Zona71/5133",
@@ -148,62 +198,6 @@
         "assets/tg/tg_5115_6.jpg"
       ],
       "image": "assets/tg/tg_5115_0.jpg",
-      "mediaType": "image",
-      "inStock": true
-    },
-    {
-      "id": 5109,
-      "postUrl": "https://t.me/Tula_Zona71/5109",
-      "date": "2026-12-26",
-      "category": "Телефоны",
-      "title": "iPhone 13 128 гб",
-      "description": "Полностью оригинальный, не вскрывался · АКБ 67% · Face ID, True Tone, камеры и микрофон работают",
-      "bullets": [
-        "✅Полностью оригинальный, не вскрывался",
-        "✅АКБ 67%",
-        "✅Face ID, True Tone, камеры и микрофон работают",
-        "✅Любые проверки с вашей стороны",
-        "✅Комплект телефон. В подарок: шнур+блок, чехол и защитное стекло",
-        "✅ Trade-in на ваш iPhone (оценивается ниже рыночной цены)"
-      ],
-      "price": "17 500 ₽",
-      "channelPrice": "15 000 ₽",
-      "priceNumeric": 15000,
-      "media": [
-        {
-          "type": "image",
-          "src": "assets/tg/tg_5109_0.jpg"
-        },
-        {
-          "type": "image",
-          "src": "assets/tg/tg_5109_1.jpg"
-        },
-        {
-          "type": "image",
-          "src": "assets/tg/tg_5109_2.jpg"
-        },
-        {
-          "type": "image",
-          "src": "assets/tg/tg_5109_3.jpg"
-        },
-        {
-          "type": "image",
-          "src": "assets/tg/tg_5109_4.jpg"
-        },
-        {
-          "type": "image",
-          "src": "assets/tg/tg_5109_5.jpg"
-        }
-      ],
-      "photos": [
-        "assets/tg/tg_5109_0.jpg",
-        "assets/tg/tg_5109_1.jpg",
-        "assets/tg/tg_5109_2.jpg",
-        "assets/tg/tg_5109_3.jpg",
-        "assets/tg/tg_5109_4.jpg",
-        "assets/tg/tg_5109_5.jpg"
-      ],
-      "image": "assets/tg/tg_5109_0.jpg",
       "mediaType": "image",
       "inStock": true
     },
@@ -540,41 +534,6 @@
       "inStock": true
     },
     {
-      "id": 5082,
-      "postUrl": "https://t.me/Tula_Zona71/5082",
-      "date": "2026-12-23",
-      "category": "Часы",
-      "title": "Apple Watch 3 42mm",
-      "description": "Полностью оригинальный · АКБ 100% · Все функции работают",
-      "bullets": [
-        "✅Полностью оригинальный",
-        "✅АКБ 100%",
-        "✅Все функции работают",
-        "✅Любые проверки с вашей стороны",
-        "✅Комплект часы"
-      ],
-      "price": "5 500 ₽",
-      "channelPrice": "4 000 ₽",
-      "priceNumeric": 4000,
-      "media": [
-        {
-          "type": "image",
-          "src": "assets/tg/tg_5082_0.jpg"
-        },
-        {
-          "type": "image",
-          "src": "assets/tg/tg_5082_1.jpg"
-        }
-      ],
-      "photos": [
-        "assets/tg/tg_5082_0.jpg",
-        "assets/tg/tg_5082_1.jpg"
-      ],
-      "image": "assets/tg/tg_5082_0.jpg",
-      "mediaType": "image",
-      "inStock": true
-    },
-    {
       "id": 5078,
       "postUrl": "https://t.me/Tula_Zona71/5078",
       "date": "2026-12-23",
@@ -839,62 +798,6 @@
       "inStock": true
     },
     {
-      "id": 4990,
-      "postUrl": "https://t.me/Tula_Zona71/4990",
-      "date": "2026-12-14",
-      "category": "Телефоны",
-      "title": "iPhone 15 Pro Max 256 гб",
-      "description": "Полностью оригинальный, не вскрывался · АКБ 83% · Face ID, True Tone, камеры и микрофон работают",
-      "bullets": [
-        "✅Полностью оригинальный, не вскрывался",
-        "✅АКБ 83%",
-        "✅Face ID, True Tone, камеры и микрофон работают",
-        "✅Любые проверки с вашей стороны",
-        "✅Комплект телефон",
-        "✅Так же можно приобрести: блок+шнур 1000 руб. Чехол 500 руб."
-      ],
-      "price": "49 500 ₽",
-      "channelPrice": "47 000 ₽",
-      "priceNumeric": 47000,
-      "media": [
-        {
-          "type": "image",
-          "src": "assets/tg/tg_4990_0.jpg"
-        },
-        {
-          "type": "image",
-          "src": "assets/tg/tg_4990_1.jpg"
-        },
-        {
-          "type": "image",
-          "src": "assets/tg/tg_4990_2.jpg"
-        },
-        {
-          "type": "image",
-          "src": "assets/tg/tg_4990_3.jpg"
-        },
-        {
-          "type": "image",
-          "src": "assets/tg/tg_4990_4.jpg"
-        },
-        {
-          "type": "image",
-          "src": "assets/tg/tg_4990_5.jpg"
-        }
-      ],
-      "photos": [
-        "assets/tg/tg_4990_0.jpg",
-        "assets/tg/tg_4990_1.jpg",
-        "assets/tg/tg_4990_2.jpg",
-        "assets/tg/tg_4990_3.jpg",
-        "assets/tg/tg_4990_4.jpg",
-        "assets/tg/tg_4990_5.jpg"
-      ],
-      "image": "assets/tg/tg_4990_0.jpg",
-      "mediaType": "image",
-      "inStock": true
-    },
-    {
       "id": 4968,
       "postUrl": "https://t.me/Tula_Zona71/4968",
       "date": "2026-12-13",
@@ -947,62 +850,6 @@
         "assets/tg/tg_4968_5.jpg"
       ],
       "image": "assets/tg/tg_4968_0.jpg",
-      "mediaType": "image",
-      "inStock": true
-    },
-    {
-      "id": 4922,
-      "postUrl": "https://t.me/Tula_Zona71/4922",
-      "date": "2026-12-06",
-      "category": "Телефоны",
-      "title": "iPhone 14 Pro Max 128 гб",
-      "description": "Полностью в оригинале, не вскрывался · АКБ 85% · Face ID, True Tone, камеры и микрофон работают",
-      "bullets": [
-        "✅Полностью в оригинале, не вскрывался",
-        "✅АКБ 85%",
-        "✅Face ID, True Tone, камеры и микрофон работают",
-        "✅Любые проверки с вашей стороны",
-        "✅Комплект телефон и коробка",
-        "✅Так же можно приобрести: блок+шнур 1000 руб. Чехол 500 руб."
-      ],
-      "price": "37 500 ₽",
-      "channelPrice": "35 000 ₽",
-      "priceNumeric": 35000,
-      "media": [
-        {
-          "type": "image",
-          "src": "assets/tg/tg_4922_0.jpg"
-        },
-        {
-          "type": "image",
-          "src": "assets/tg/tg_4922_1.jpg"
-        },
-        {
-          "type": "image",
-          "src": "assets/tg/tg_4922_2.jpg"
-        },
-        {
-          "type": "image",
-          "src": "assets/tg/tg_4922_3.jpg"
-        },
-        {
-          "type": "image",
-          "src": "assets/tg/tg_4922_4.jpg"
-        },
-        {
-          "type": "image",
-          "src": "assets/tg/tg_4922_5.jpg"
-        }
-      ],
-      "photos": [
-        "assets/tg/tg_4922_0.jpg",
-        "assets/tg/tg_4922_1.jpg",
-        "assets/tg/tg_4922_2.jpg",
-        "assets/tg/tg_4922_3.jpg",
-        "assets/tg/tg_4922_4.jpg",
-        "assets/tg/tg_4922_5.jpg"
-      ],
-      "image": "assets/tg/tg_4922_0.jpg",
       "mediaType": "image",
       "inStock": true
     },

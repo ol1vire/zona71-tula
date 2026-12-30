@@ -2231,3 +2231,6 @@ p {
     transition-delay: 0ms !important;
   }
 }
+.name{
+  color: var(--fg-56);
+}
