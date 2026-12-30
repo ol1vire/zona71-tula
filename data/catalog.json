@@ -1,16 +1,16 @@
 {
   "source": "https://t.me/Tula_Zona71",
-  "updatedAt": "2026-12-29T14:14:02.663267+00:00",
-  "totalInStock": 37,
+  "updatedAt": "2026-12-30T07:21:05.861746+00:00",
+  "totalInStock": 36,
   "promoBanner": "Запускаем акцию в честь Нового Года🎄🎁 — При покупке телефона дарим защитное стекло, чехол, блок и шнур ❤️",
   "categories": [
     {
       "name": "Телефоны",
-      "count": 13
+      "count": 11
     },
     {
       "name": "Часы",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Колонки",
@@ -87,62 +87,6 @@
         "assets/tg/tg_5133_5.jpg"
       ],
       "image": "assets/tg/tg_5133_0.jpg",
-      "mediaType": "image",
-      "inStock": true
-    },
-    {
-      "id": 5122,
-      "postUrl": "https://t.me/Tula_Zona71/5122",
-      "date": "2026-12-27",
-      "category": "Телефоны",
-      "title": "iPhone 12 128 гб",
-      "description": "Полностью оригинальный · Менялся АКБ · АКБ 100%",
-      "bullets": [
-        "✅Полностью оригинальный",
-        "🪛Менялся АКБ",
-        "✅АКБ 100%",
-        "✅Face ID, True Tone, камеры и микрофон работают",
-        "✅Любые проверки с вашей стороны",
-        "✅Комплект телефон. В подарок: шнур+блок, чехол и защитное стекло"
-      ],
-      "price": "14 500 ₽",
-      "channelPrice": "12 000 ₽",
-      "priceNumeric": 12000,
-      "media": [
-        {
-          "type": "image",
-          "src": "assets/tg/tg_5122_0.jpg"
-        },
-        {
-          "type": "image",
-          "src": "assets/tg/tg_5122_1.jpg"
-        },
-        {
-          "type": "image",
-          "src": "assets/tg/tg_5122_2.jpg"
-        },
-        {
-          "type": "image",
-          "src": "assets/tg/tg_5122_3.jpg"
-        },
-        {
-          "type": "image",
-          "src": "assets/tg/tg_5122_4.jpg"
-        },
-        {
-          "type": "image",
-          "src": "assets/tg/tg_5122_5.jpg"
-        }
-      ],
-      "photos": [
-        "assets/tg/tg_5122_0.jpg",
-        "assets/tg/tg_5122_1.jpg",
-        "assets/tg/tg_5122_2.jpg",
-        "assets/tg/tg_5122_3.jpg",
-        "assets/tg/tg_5122_4.jpg",
-        "assets/tg/tg_5122_5.jpg"
-      ],
-      "image": "assets/tg/tg_5122_0.jpg",
       "mediaType": "image",
       "inStock": true
     },
@@ -596,6 +540,41 @@
       "inStock": true
     },
     {
+      "id": 5082,
+      "postUrl": "https://t.me/Tula_Zona71/5082",
+      "date": "2026-12-23",
+      "category": "Часы",
+      "title": "Apple Watch 3 42mm",
+      "description": "Полностью оригинальный · АКБ 100% · Все функции работают",
+      "bullets": [
+        "✅Полностью оригинальный",
+        "✅АКБ 100%",
+        "✅Все функции работают",
+        "✅Любые проверки с вашей стороны",
+        "✅Комплект часы"
+      ],
+      "price": "5 500 ₽",
+      "channelPrice": "4 000 ₽",
+      "priceNumeric": 4000,
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5082_0.jpg"
+        },
+        {
+          "type": "image",
+          "src": "assets/tg/tg_5082_1.jpg"
+        }
+      ],
+      "photos": [
+        "assets/tg/tg_5082_0.jpg",
+        "assets/tg/tg_5082_1.jpg"
+      ],
+      "image": "assets/tg/tg_5082_0.jpg",
+      "mediaType": "image",
+      "inStock": true
+    },
+    {
       "id": 5078,
       "postUrl": "https://t.me/Tula_Zona71/5078",
       "date": "2026-12-23",
@@ -968,51 +947,6 @@
         "assets/tg/tg_4968_5.jpg"
       ],
       "image": "assets/tg/tg_4968_0.jpg",
-      "mediaType": "image",
-      "inStock": true
-    },
-    {
-      "id": 4944,
-      "postUrl": "https://t.me/Tula_Zona71/4944",
-      "date": "2026-12-09",
-      "category": "Телефоны",
-      "title": "Action 15 Pro 8/256 gb",
-      "description": "АКБ держит хорошо · Face ID, отпечаток пальца, камеры и микрофон работают · Любые проверки с вашей стороны",
-      "bullets": [
-        "✅АКБ держит хорошо",
-        "✅Face ID, отпечаток пальца, камеры и микрофон работают",
-        "✅Любые проверки с вашей стороны",
-        "✅Комплект телефон",
-        "✅Так же можно приобрести: блок+шнур 1000 руб."
-      ],
-      "price": "15 500 ₽",
-      "channelPrice": "13 000 ₽",
-      "priceNumeric": 13000,
-      "media": [
-        {
-          "type": "image",
-          "src": "assets/tg/tg_4944_0.jpg"
-        },
-        {
-          "type": "image",
-          "src": "assets/tg/tg_4944_1.jpg"
-        },
-        {
-          "type": "image",
-          "src": "assets/tg/tg_4944_2.jpg"
-        },
-        {
-          "type": "image",
-          "src": "assets/tg/tg_4944_3.jpg"
-        }
-      ],
-      "photos": [
-        "assets/tg/tg_4944_0.jpg",
-        "assets/tg/tg_4944_1.jpg",
-        "assets/tg/tg_4944_2.jpg",
-        "assets/tg/tg_4944_3.jpg"
-      ],
-      "image": "assets/tg/tg_4944_0.jpg",
       "mediaType": "image",
       "inStock": true
     },

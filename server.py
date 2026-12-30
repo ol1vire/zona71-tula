@@ -127,7 +127,7 @@ class Zona71Handler(SimpleHTTPRequestHandler):
         parsed = urlparse(self.path)
         if parsed.path == "/favicon.ico":
             self.send_response(302)
-            self.send_header("Location", "/favicon.svg")
+            self.send_header("Location", "/assets/real/logo.svg")
             self.end_headers()
             return
         if parsed.path == "/api/catalog":
